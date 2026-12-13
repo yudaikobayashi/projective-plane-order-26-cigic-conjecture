@@ -1,0 +1,150 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Cigic's conjecture and the collineation group of a projective plane of order 26},pdfauthor={Yudai Kobayashi},pdfsubject={Finite geometry; projective planes},pdfkeywords={projective plane of order 26, Cigic conjecture, collineation group, collineation of order 23, elation, finite projective plane}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\repourl}{https://github.com/yudaikobayashi/projective-plane-order-26-cigic-conjecture}
+\title{Cigi\'c's conjecture and the collineation group\\ of a projective plane of order 26}
+\author{Yudai Kobayashi}
+\date{December 2026\\[4pt]\small Not peer reviewed. \url{\repourl}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Cigi\'c (1986) showed that the full collineation group $G$ of a projective plane of order $26$ is a $\{3,5,13,23\}$-group and conjectured that it is a $\{3,5,13\}$-group. Using two companion notes (no collineation of order $23$ fixing a subplane of order $3$; no elation of order $p$ in a plane of order $2p$), we record that the conjecture holds and that a plane of order $26$ has no elation of order $13$. We then show, by group-theoretic arguments on the remaining types of elements of prime order, that $|G|\in\{1,3,5,9,13,15,25,27,39,75,81\}$.
+\end{abstract}
+
+\noindent\textbf{How to cite.} Y.~Kobayashi, \emph{Cigi\'c's conjecture and the collineation group of a projective plane of order 26}, 2026, \url{\repourl} (not peer reviewed).
+
+\section{Introduction}
+
+The existence of a projective plane of order $26$ is open. Since $26\equiv2\pmod4$ and $26=5^2+1^2$, it is not excluded by the Bruck--Ryser theorem~\cite{BR}. Let $G$ be the full collineation group of such a plane $\Pi$. A \emph{collineation} is a permutation of the points that maps lines to lines; an \emph{elation} is a collineation fixing every point of a line $L$ (the axis) and every line through a point $P\in L$ (the centre). By Hughes~\cite{Hug,HugT}, a plane of order $n\equiv2\pmod4$, $n>2$, has no collineation of order $2$; so $|G|$ is odd and $G$ is solvable~\cite{FT}. Cigi\'c~\cite{Cig} went through the possible fixed structures of collineations of prime order and proved that $G$ is a $\{3,5,13,23\}$-group; he listed five possible types of elements of prime order~\cite[Corollary, p.~158]{Cig} and conjectured that $G$ is a $\{3,5,13\}$-group.
+
+Two of Cigi\'c's types are removed in companion notes. A collineation of order $23$ fixes a subplane of order $3$~\cite{Cig}, and there is none~\cite{K1}; an elation of order $13$ does not exist by the following theorem~\cite{K2}.
+
+\begin{theorem}[{\cite[Theorem~1.1]{K2}}]\label{t:elation}
+Let $n\equiv2\pmod4$, $n>2$. A projective plane of order $n$ has no group of elations of order $n/2$ with a common centre and a common axis.
+\end{theorem}
+
+\begin{corollary}\label{c:elation}
+A projective plane of order $26$ has no elation of order $13$.
+\end{corollary}
+
+\begin{corollary}[Cigi\'c's conjecture]\label{c:group}
+The full collineation group of a projective plane of order $26$ is a $\{3,5,13\}$-group.
+\end{corollary}
+
+What remains of Cigi\'c's list is:
+\begin{itemize}
+\item order $13$: a \emph{semi-elation}, i.e.\ a collineation whose fixed structure is a single flag: its only fixed point $P$ and only fixed line $L$ satisfy $P\in L$ (this name is ours);
+\item order $5$: a \emph{semi-homology}, fixing a point $P$ and a line $L$ with $P\notin L$, exactly $k$ points of $L$, and the lines $L$ and $PQ$ for the $k$ fixed points $Q\in L$, where $k=2$, $12$ or $22$ (so $3$, $13$ or $23$ fixed points; for $k=2$ the fixed points form a triangle);
+\item order $3$: a semi-homology whose only fixed point $P$ and only fixed line $L$ satisfy $P\notin L$ (an \emph{antiflag element}); or a planar collineation fixing a subplane of order $2$ pointwise (a \emph{Fano element}).
+\end{itemize}
+From these types we obtain several restrictions on $G$ (Section~\ref{s:group}); the main one is:
+
+\begin{theorem}\label{t:order}
+$|G|\in\{1,3,5,9,13,15,25,27,39,75,81\}$. More precisely, $G$ is a $3$-group of order at most $81$, or $G\cong\mathbb Z_5$, $\mathbb Z_{25}$, $\mathbb Z_5^2$, $\mathbb Z_{13}$, $\mathbb Z_{15}$, $\mathbb Z_{13}\rtimes\mathbb Z_3$ (non-abelian) or $\mathbb Z_5^2\rtimes\mathbb Z_3$.
+\end{theorem}
+
+\emph{Status.} All proofs are by hand; each was re-derived and checked separately. The companion notes~\cite{K1,K2} have their own status statements; the non-existence of collineations of order $23$ was also confirmed by computer and by a Lean~4 formalisation of its proof. We use Hughes' theorem that $|G|$ is odd, the Feit--Thompson theorem, and Cigi\'c's list of types; we could not read Hughes' original paper and took its statement from secondary accounts. Most derivations were made by AI (Claude, Anthropic) under the author's direction. We found no proof of Cigi\'c's conjecture and no statement of Theorem~\ref{t:order} in the literature we could access. They do not decide whether a projective plane of order $26$ exists.
+
+\section{Elations and Cigi\'c's conjecture}
+
+\emph{Sketch of the proof of Theorem~\ref{t:elation}~\cite{K2}.} Let the group $E$ of order $n/2$ have centre $P$ and axis $L$. Each line $g\ne L$ through $P$ carries two $E$-orbits of points off $L$, and for each point $R\ne P$ of $L$ the lines $\ne L$ through $R$ form two $E$-orbits; each of them meets $g$ in one of the two point orbits. Recording which, with signs $\pm1$, gives for each $R$ a vector $h_R\in\{\pm1\}^n$ indexed by the $n$ lines $g$, and counting the intersections of lines through two points $R\ne R'$ of $L$ shows that the $h_R$ are pairwise orthogonal. So they form a Hadamard matrix of order $n$, which does not exist for $n\equiv2\pmod4$, $n>2$. The same counting was used by Suetake~\cite{Sue} for $n\equiv0\pmod4$, where it gives a Hadamard design.
+
+\emph{Proof of Corollary~\ref{c:elation}.} An elation of order $13$ generates an elation group of order $13=26/2$ with a common centre and axis. \qed
+
+\emph{Proof of Corollary~\ref{c:group}.} By~\cite{Cig}, every prime divisor of $|G|$ lies in $\{3,5,13,23\}$, and a collineation of order $23$ fixes a subplane of order $3$ pointwise. By~\cite[Theorem~1.1, Corollary~1.2]{K1} (the case $m=3$, $n=26$, $p=23$) there is no such collineation. By Cauchy's theorem, $23\nmid|G|$. \qed
+
+\section{The collineation group}\label{s:group}
+
+We write $\mathrm{Fix}(g)$ for the set of fixed points and lines of $g$, and use repeatedly that \emph{if $g$ and $h$ commute, then $h$ maps $\mathrm{Fix}(g)$ to itself}. For an element $\tau$ of order $5$ with $k\ge12$, the point $P$ is the only fixed point off $L$, and $L$ is the only fixed line with at least $3$ fixed points; so any collineation preserving $\mathrm{Fix}(\tau)$ fixes $P$ and $L$. Two commuting antiflag elements have the same $P$ and $L$. Below, $\sigma$, $\tau$, $\rho$ denote elements of order $13$, $5$, $3$.
+
+\begin{theorem}[commuting elements]\label{t:comm}
+\begin{enumerate}
+\item A Fano element $\rho$ commutes with no $\tau$ and no $\sigma$.
+\item An antiflag element $\rho$ commutes with no $\sigma$.
+\item No $\tau$ commutes with a $\sigma$.
+\item If an antiflag element $\rho$ commutes with $\tau$, then $\tau$ has $k=12$, and $\rho$, $\tau$ have the same $P$ and $L$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(1) $\tau$ or $\sigma$ acts on the subplane $\mathrm{Fix}(\rho)$ of order $2$, whose collineation group has order $168=2^3\cdot3\cdot7$; so it fixes all $7$ points of it, among them four points with no three collinear. But among any four fixed points of $\tau$ three lie on $L$, and $\sigma$ fixes only one point.
+(2) $\rho$ would fix the flag $(P,L)$ of $\sigma$, but it fixes only an antiflag.
+(3) If $k=2$, $\sigma$ acts on the three fixed points of $\tau$ and fixes them all. If $k\ge12$, $\sigma$ fixes $P_\tau\notin L_\tau$. Both contradict $\mathrm{Fix}(\sigma)$ being a flag.
+(4) $\tau$ fixes the only fixed point $P_\rho$ of $\rho$, and $\rho$ acts on the fixed points of $\tau$ with exactly one fixed point, so their number $k+1\in\{3,13,23\}$ is $\equiv1\pmod3$: $k=12$. Then $\rho$ fixes $P_\tau$ and $L_\tau$, so these are $P_\rho$, $L_\rho$.
+\end{proof}
+
+\begin{theorem}\label{t:13}
+$13^2\nmid|G|$, and $C_G(\sigma)=\langle\sigma\rangle$ for every element $\sigma$ of order $13$.
+\end{theorem}
+This is also the case $p=13$ of a general theorem for planes of order $2p$, $p\equiv5\pmod8$~\cite[Theorem~1.4]{K2}, whose proof does not use the types of elements of order $3$ and $5$. We give the short proof for $n=26$.
+\begin{proof}
+If $\sigma'$ of order $13$ commutes with $\sigma$, it fixes the flag $(P,L)$ of $\sigma$ and is a semi-elation with the same flag. If $\sigma'\notin\langle\sigma\rangle$, the group $\langle\sigma,\sigma'\rangle\cong\mathbb Z_{13}^2$ acts semi-regularly on the $26$ points of $L\setminus\{P\}$, impossible. An element $g$ of order $169$ would have all orbits on $L\setminus\{P\}$ of length $169$ (a non-trivial stabiliser would contain $\langle g^{13}\rangle$, which fixes no point there). So a Sylow $13$-subgroup has order $13$. With Theorem~\ref{t:comm}(1)--(3), no element of prime power order outside $\langle\sigma\rangle$ commutes with $\sigma$; hence $C_G(\sigma)=\langle\sigma\rangle$.
+\end{proof}
+
+\begin{theorem}\label{t:five}
+\begin{enumerate}
+\item If $E\le G$, $E\cong\mathbb Z_5^2$, then all elements of order $5$ in $E$ have $k=2$ and fix the same triangle $T$, and $E$ acts semi-regularly on the points outside $T$.
+\item If $g\in G$ has order $25$, then $g^5$ has $k=2$.
+\item A Sylow $5$-subgroup of $G$ has order at most $25$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(1) Let $H_1,\dots,H_6$ be the subgroups of order $5$ of $E$, with data $P_j,L_j,k_j$. $E$ acts on $\mathrm{Fix}(H_j)$; it fixes $P_j$ and $L_j$, and at least two of the $k_j\equiv2\pmod5$ fixed points of $H_j$ on $L_j$. So $\mathrm{Fix}(E)\subseteq\mathrm{Fix}(H_1)$ consists of $P_1$ and $m\ge2$ points of $L_1$, with $m\equiv k_1\equiv2\pmod5$. If $m\ge3$, then $L_1$ is the only line with three points of $\mathrm{Fix}(E)$, so all $H_j$ have $L_j=L_1$, $P_j=P_1$, and $k_j\ge m$. A point of $L_1$ fixed by $H_j$ but not by $E$ has stabiliser $H_j$; the others outside $\mathrm{Fix}(E)$ have trivial stabiliser; so $27-m-\sum_j(k_j-m)$ is a non-negative multiple of $25$. For $m=7,12,17,22$ and $k_j\in\{12,22\}$, $k_j\ge m$, this number is negative, or $15-10s$ with $0\le s\le6$, or negative, or $5$, never a multiple of $25$. So $m=2$ and $\mathrm{Fix}(E)$ is a triangle $T$; each $P_j$ is a vertex and $L_j$ the opposite side. On a side, the $25$ points other than the vertices are fixed only by the $H_j$ with $L_j$ equal to that side, so $25-\sum(k_j-2)$ over these $j$ is a non-negative multiple of $25$; as $k_j-2\in\{0,10,20\}$, all $k_j=2$. Thus $\mathrm{Fix}(H_j)=T$ for all $j$, and $E$ is semi-regular outside $T$.
+(2) The points not fixed by $g^5$ lie in orbits of $\langle g\rangle$ of length $25$, so $25\mid703-(k+1)$, which holds only for $k=2$.
+(3) Let $Q$ be a Sylow $5$-subgroup and $z\in Z(Q)$ of order $5$. If $|Q|\ge25$, $z$ lies in a subgroup of order $25$, and by (1), (2) $\mathrm{Fix}(z)$ is a triangle $T$. Every element $x$ of order $5$ of $Q$ outside $\langle z\rangle$ generates with $z$ a group $\mathbb Z_5^2$, so $\mathrm{Fix}(x)=T$ by (1). Hence no non-trivial element of $Q$ fixes a point outside $T$, and $Q$ acts semi-regularly on the $25$ non-vertex points of a side of $T$: $|Q|\le25$.
+\end{proof}
+
+\begin{theorem}\label{t:three}
+\begin{enumerate}
+\item $G$ has no element of order $9$ whose cube is a Fano element, and no element of order $81$.
+\item If $V\le G$, $V\cong\mathbb Z_3^2$, then the number $t$ of its four subgroups of order $3$ generated by Fano elements is $0$ or $3$.
+\item A Sylow $3$-subgroup of $G$ has order at most $81$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(1) If $g$ has order $9$ and $g^3$ is a Fano element, the $696$ points not fixed by $g^3$ lie in orbits of length $9$, but $9\nmid696$. If $g$ has order $81$, then $g^{27}$ is an antiflag element (by the first part applied to $g^9$), and the $702$ points other than $P$ lie in orbits of length $81$, but $81\nmid702$.
+(2) By Burnside's lemma the number of point orbits of $V$ is $(703+2(7t+(4-t)))/9=(711+12t)/9$, an integer only for $t\in\{0,3\}$.
+(3) Let $S$ be a Sylow $3$-subgroup and $z\in Z(S)$ of order $3$. If $z$ is a Fano element, $S$ acts on the subplane $F=\mathrm{Fix}(z)$ of order $2$. The elements of order $3$ of the kernel $K$ of this action are Fano elements; if $|K|\ge9$, $K$ contains a subgroup of order $9$ containing $z$, cyclic with cube a Fano element or $\mathbb Z_3^2$ with $t=4$, both excluded by (1), (2). So $|K|=3$ and $|S|\le3\cdot3=9$, since $3\,\|\,168$. If $z$ is an antiflag element with $(P,L)$, then $S$ fixes $P$ and $L$. For a point $R\in L$, the elements of order $3$ of the stabiliser $S_R$ fix $P$ and $R$, so they are Fano elements, and as before $|S_R|\le3$. So $|S|\le27\cdot3=81$.
+\end{proof}
+
+\emph{Proof of Theorem~\ref{t:order}.} (a) \emph{$65\nmid|G|$.} Otherwise a Hall $\{5,13\}$-subgroup $H$ has order $5^b\cdot13$ with $1\le b\le2$; its number of Sylow $13$-subgroups divides $25$ and is $\equiv1\pmod{13}$, so it is $1$. An element $\tau$ of order $5$ normalises $\langle\sigma\rangle$, and since $5\nmid12=|\mathrm{Aut}\,\mathbb Z_{13}|$ it centralises $\sigma$, contrary to Theorem~\ref{t:comm}(3).
+
+(b) \emph{If $13\mid|G|$, then $G\cong\mathbb Z_{13}$ or $\mathbb Z_{13}\rtimes\mathbb Z_3$.} Now $|G|=3^a\cdot13$. If $O_{13}(G)=\langle\sigma\rangle\ne1$, then $G/C_G(\sigma)$ embeds in $\mathrm{Aut}\,\mathbb Z_{13}\cong\mathbb Z_{12}$ and $C_G(\sigma)=\langle\sigma\rangle$ (Theorem~\ref{t:13}), so $|G|\in\{13,39\}$; $\mathbb Z_{39}$ is excluded by Theorem~\ref{t:comm}(1), (2). If $O_{13}(G)=1$, the Fitting subgroup is $R=O_3(G)\ne1$ and $C_G(R)\le R$. Since $C_G(\sigma)=\langle\sigma\rangle$, $\sigma$ acts on the elementary abelian group $V=\Omega_1(Z(R))$ without non-trivial fixed points, so $13\mid|V|-1$; with $|V|\le81$ this gives $|V|=27$. The $13$ subgroups of order $3$ of $V$ are permuted transitively by $\sigma$ (a fixed one would be centralised by $\sigma$), so they are all of the same type. All Fano is excluded by Theorem~\ref{t:three}(2) ($t=4$ in a subgroup $\mathbb Z_3^2$). If all are antiflag, they have a common $(P,L)$, which $\sigma$ then fixes; but $\sigma$ fixes no antiflag.
+
+(c) \emph{If $3$ and $5$ divide $|G|$, then $G\cong\mathbb Z_{15}$ or $\mathbb Z_5^2\rtimes\mathbb Z_3$.} Now $13\nmid|G|$ by (a). Let $M=O_5(G)$.
+If $M=1$, the Fitting subgroup is $R=O_3(G)$ with $C_G(R)\le R$, so an element of order $5$ acts non-trivially on $R$ and hence on $R/\Phi(R)\cong\mathbb F_3^d$, $d\le4$. As $3$ has order $4$ modulo $5$, $d=4$ and $R\cong\mathbb Z_3^4$. Regard the $40$ subgroups of order $3$ of $R$ as the points of $\mathrm{PG}(3,3)$. By Theorem~\ref{t:three}(2), every line contains $1$ or $4$ antiflag points; so the antiflag points form a subspace meeting every line, that is, a hyperplane $U$ or everything. If everything, all elements of $R$ are antiflag elements with a common $(P,L)$, and $R$ acts semi-regularly on the $702$ points other than $P$; but $81\nmid702$. If $U$, the $54$ Fano elements commute with $U$, so they fix $P$ and $L$, their subplanes contain $P$ and have $L$ as a line, and each fixes exactly $3$ points of $L$; the $26$ non-trivial elements of $U$ fix no point of $L$. By Burnside's lemma $R$ has $(27+54\cdot3)/81=7/3$ orbits on $L$, impossible.
+If $|M|=5$, then $G=C_G(M)$ since $|G|$ is odd and $|\mathrm{Aut}\,\mathbb Z_5|=4$. By Theorem~\ref{t:comm}(1), (4) all elements of order $3$ are antiflag elements with the $P$ and $L$ of the generator $\tau$ of $M$, and $\tau$ has $k=12$; so $25\nmid|G|$ (Theorem~\ref{t:five}). A Sylow $3$-subgroup acts semi-regularly on the $12$ fixed points of $\tau$ on $L$, so it has order $3$, and $G\cong\mathbb Z_{15}$.
+If $|M|=25$, all elements of order $5$ of $M$ have $k=2$ (Theorem~\ref{t:five}), so by Theorem~\ref{t:comm}(1), (4) no element of order $3$ centralises an element of order $5$ of $M$. Hence $C_G(M)=M$ and $G/M$ embeds in $\mathrm{Aut}\,M$, which is $\mathbb Z_{20}$ or $\mathrm{GL}(2,5)$ of order $480=2^5\cdot3\cdot5$. As $3\mid|G|$ and $M$ is a Sylow $5$-subgroup, $M\cong\mathbb Z_5^2$, $|G|=75$ and $G\cong\mathbb Z_5^2\rtimes\mathbb Z_3$.
+
+(d) Otherwise $G$ is a $3$-group, a $5$-group or a $13$-group, of order at most $81$, $25$, $13$ by Theorems~\ref{t:three}, \ref{t:five} and~\ref{t:13}. \qed
+
+\begin{remark}
+We do not know whether the cases $|S|=81$ (where $S$ fixes an antiflag $(P,L)$ and is transitive on $L$), $\mathbb Z_3^2$ with $t=3$, $\mathbb Z_{13}\rtimes\mathbb Z_3$, $\mathbb Z_{15}$, $\mathbb Z_5^2\rtimes\mathbb Z_3$, or any single remaining type of order $3$, $5$ or $13$ occur.
+\end{remark}
+
+\section*{Files}
+\texttt{code/arith\_check.py} re-computes the small arithmetic used in Theorems~\ref{t:five}, \ref{t:three} and in the proof of Theorem~\ref{t:order} (orbit counts and Burnside's lemma); its output is \texttt{code/expected/arith\_check.log}.
+
+\begin{thebibliography}{9}
+\bibitem{BR} R.~H.~Bruck and H.~J.~Ryser, The nonexistence of certain finite projective planes, \emph{Canad. J. Math.} 1 (1949), 88--93.
+\bibitem{Cig} V.~Cigi\'c, A study of the full collineation group of the projective plane of order 26, \emph{Publ. Inst. Math. (Beograd) (N.S.)} 40(54) (1986), 153--159.
+\bibitem{FT} W.~Feit and J.~G.~Thompson, Solvability of groups of odd order, \emph{Pacific J. Math.} 13 (1963), 775--1029.
+\bibitem{Hug} D.~R.~Hughes, Generalized incidence matrices over group algebras, \emph{Illinois J. Math.} 1 (1957), 545--551.
+\bibitem{HugT} D.~R.~Hughes, Collineations and generalized incidence matrices, \emph{Trans. Amer. Math. Soc.} 86 (1957), 284--296.
+\bibitem{K1} Y.~Kobayashi, Collineations of prime order $n-m$ fixing a subplane of order $m$ in projective planes of order $(m+2)^2+1$, 2026, \url{https://github.com/yudaikobayashi/projective-planes-subplane-fixing-collineations}.
+\bibitem{K2} Y.~Kobayashi, Collineations of order $p$ of projective planes of order $2p$, 2026, \url{https://github.com/yudaikobayashi/projective-planes-order-2p-collineations}.
+\bibitem{Sue} C.~Suetake, Projective planes and Hadamard designs, \emph{RIMS K\^oky\^uroku} 1109 (1999), 90--100; \emph{J. Combin. Theory Ser. A} 93 (2001), 93--111.
+\end{thebibliography}
+
+\end{document}

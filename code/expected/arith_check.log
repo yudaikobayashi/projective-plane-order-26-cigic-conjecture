@@ -1,0 +1,39 @@
+== 1a positive control PG(2,q): (d tested, false obstructions)
+ q=2 (813, 0)
+ q=3 (2351, 0)
+ q=5 (5883, 0)
+ q=7 (2635, 0)
+ q=11 (3818, 0)
+== 1b n=26 norm table (True = no obstruction)
+ d=3 False
+ d=5 False
+ d=9 False
+ d=13 False
+ d=15 True
+ d=25 False
+ d=27 False
+ d=39 True
+ d=45 True
+ d=65 False
+ d=75 True
+ d=117 True
+ d=169 False
+ d=195 True
+== 1c Hughes Thm 2.5 for n=26: f, e_p parity, obstruction
+ ok (obstruction exactly for f even)
+== 2a Z25: k with 25 | 703-(k+1): [2]
+== 2b Z9 with cube Fano: 696 % 9 = 3 ; cube antiflag: 702 % 9 = 0 ; Z27: 702 % 27 = 0 ; Z81: 702 % 81 = 54
+== 2c Z3^2, t = #Fano subgroups allowed by Burnside: [0, 3]
+== 2d Z5^2 with m>=7: solutions []
+   m=2: per-side choices of (k_j-2): {(0, 0, 0, 0, 0, 0)}
+== 2e Z3^4 (hyperplane of antiflag elems): orbits on L = 2.3333333333333335
+== 2f |S|=81 transitive on L: Fano subgroups N_F = 9.0 ; orbits off L+P = 9.0
+== 2g multiplicities (must be even where field obstructs)
+  Z3 f=1 {3: (234, 'even')}
+  Z3 f=7 {3: (232, 'even')}
+  Z9 (cube f=1) {3: (78, 'even'), 9: (78, 'even')}
+  Z27 {3: (26, 'even'), 9: (26, 'even'), 27: (26, 'even')}
+  Z5 f=3,13,23 {5: (140, 'even')}
+  Z25 (f=3) {5: (28, 'even'), 25: (28, 'even')}
+  Z15 (3:f=1, 5:f=13) {3: (50, 'even'), 5: (46, 'even'), 15: (46, 'even')}
+  Z13 f=1 {13: (54, 'even')}

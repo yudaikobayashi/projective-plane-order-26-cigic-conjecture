@@ -1,0 +1,76 @@
+# Cigić conjecture for the projective plane of order 26: no collineation of order 23, no elation of order 13, and the possible orders of the collineation group
+
+**Main theorem (Corollary 1.3, Cigić's conjecture).** The full collineation group of a projective plane of order 26 is a {3, 5, 13}-group. In words: a projective plane of order 26, if it exists, has no collineation of order 23, and every prime dividing the order of its collineation group is 3, 5 or 13.
+
+Why it matters: the existence of a projective plane of order 26 is open. In 1986 V. Cigić showed that the collineation group is a {3, 5, 13, 23}-group and conjectured that 23 does not occur; we found no later work on it. We prove the conjecture, remove the elation of order 13, and show (Theorem 1.4) that the order of the collineation group is one of 11 numbers: 1, 3, 5, 9, 13, 15, 25, 27, 39, 75, 81.
+
+> **Status.** **Not peer reviewed.** All proofs are by hand (in the paper) and were re-derived and checked separately. The two ingredients from the companion repositories have their own status statements; the absence of collineations of order 23 was also confirmed by computer and by a Lean 4 formalization of its proof.
+> We found no proof of Cigić's conjecture and no statement of Theorem 1.4 in the literature we could access.
+> Most derivations were made by AI (Claude, Anthropic) under the author's direction. The results do not decide whether a projective plane of order 26 exists.
+
+## Terms
+
+- A **projective plane of order n** has n² + n + 1 points and as many lines; every line has n + 1 points, every point is on n + 1 lines, two points span one line and two lines meet in one point.
+- A **collineation** is a permutation of the points that maps lines to lines; the collineations form the **collineation group** G.
+- An **elation** with **centre** P and **axis** L (P on L) is a collineation that fixes every point of L and every line through P.
+- A **semi-elation** (our name) is a collineation whose fixed structure is a single flag: it fixes exactly one point P and one line L, and P is on L.
+- A **Fano element** is a collineation of order 3 that fixes a subplane of order 2 (a Fano plane) pointwise; an **antiflag element** fixes exactly one point P and one line L with P not on L.
+
+## Results
+
+Numbers as in the paper ([`paper/main.pdf`](paper/main.pdf)).
+
+- **Theorem 1.1** (from [projective-planes-order-2p-collineations](https://github.com/yudaikobayashi/projective-planes-order-2p-collineations), Theorem 1.1). If n ≡ 2 (mod 4), n > 2, a projective plane of order n has no group of elations of order n/2 with a common centre and axis. The paper includes a one-paragraph sketch (a Hadamard matrix of order n would arise).
+- **Corollary 1.2.** A projective plane of order 26 has no elation of order 13.
+- **Corollary 1.3 (Cigić's conjecture).** The collineation group of a projective plane of order 26 is a {3, 5, 13}-group. Proof: Cigić (1986) showed that G is a {3, 5, 13, 23}-group and that a collineation of order 23 fixes a subplane of order 3; there is no such collineation by [projective-planes-subplane-fixing-collineations](https://github.com/yudaikobayashi/projective-planes-subplane-fixing-collineations), Theorem 1.1 with m = 3.
+- **Theorem 1.4.** |G| ∈ {1, 3, 5, 9, 13, 15, 25, 27, 39, 75, 81}. More precisely, G is a 3-group of order at most 81, or G ≅ Z5, Z25, Z5², Z13, Z15, Z13 ⋊ Z3 (non-abelian) or Z5² ⋊ Z3.
+- **Theorems 3.1–3.4** (lemmas on the group, each with its own number): which elements of prime order can commute (3.1); 13² does not divide |G| and C_G(σ) = ⟨σ⟩ for σ of order 13 (3.2; also a case of a general theorem for planes of order 2p); subgroups Z5², elements of order 25, Sylow 5-subgroups of order ≤ 25 (3.3); elements of order 9 and 81, subgroups Z3², Sylow 3-subgroups of order ≤ 81 (3.4).
+
+**Remaining types** (what is not excluded): order 13, a semi-elation; order 5, a collineation fixing an antiflag (P, L) and 2, 12 or 22 points of L; order 3, an antiflag element or a Fano element. We do not know whether any of them, or any of the groups in Theorem 1.4 other than the trivial group, occurs.
+
+**Dependencies.** Cigić (1986) for the list of types of elements of prime order; Hughes (1957) for |G| odd; Feit–Thompson (1963) for solvability; the two companion repositories above. We could not read Hughes' original paper and took its statement from secondary accounts.
+
+## Contents
+
+- Paper: [`paper/main.pdf`](paper/main.pdf) (source `paper/main.tex`).
+- Code: [`code/arith_check.py`](code/arith_check.py), re-computing the small arithmetic used in the proofs (orbit counts, Burnside's lemma); expected output `code/expected/arith_check.log`.
+
+## Reproduction
+
+```
+cd code
+python -I arith_check.py > out.log    # about 10 s; Python 3 with sympy, numpy
+```
+
+Compare with `code/expected/arith_check.log` (reproduced identically on 2026-12-14). Paper: `make -C paper` (latexmk, about 10 s).
+
+## Related repositories
+
+- [projective-planes-subplane-fixing-collineations](https://github.com/yudaikobayashi/projective-planes-subplane-fixing-collineations): no collineation of prime order n − m fixing a subplane of order m when n = (m+2)² + 1 (includes n = 26, order 23), with a Lean 4 formalization.
+- [projective-planes-order-2p-collineations](https://github.com/yudaikobayashi/projective-planes-order-2p-collineations): no elation of order p in a projective plane of order 2p (Hadamard matrix argument), and the centraliser of a collineation of order p.
+
+## How to cite
+
+```bibtex
+@misc{Kobayashi2026cigic,
+  author       = {Yudai Kobayashi},
+  title        = {Cigi{\'c}'s conjecture and the collineation group of a projective plane of order 26},
+  year         = {2026},
+  howpublished = {\url{https://github.com/yudaikobayashi/projective-plane-order-26-cigic-conjecture}},
+  note         = {Not peer reviewed}
+}
+```
+
+Machine-readable: [`CITATION.cff`](CITATION.cff).
+
+## Licence
+
+Paper and text: CC BY 4.0 (attribution required). Code: MIT. See [`LICENSE`](LICENSE) and [`code/LICENSE`](code/LICENSE).
+
+## References
+
+- V. Cigić, A study of the full collineation group of the projective plane of order 26, *Publ. Inst. Math. (Beograd) (N.S.)* 40(54) (1986), 153–159.
+- D. R. Hughes, Generalized incidence matrices over group algebras, *Illinois J. Math.* 1 (1957), 545–551; Collineations and generalized incidence matrices, *Trans. Amer. Math. Soc.* 86 (1957), 284–296.
+- W. Feit and J. G. Thompson, Solvability of groups of odd order, *Pacific J. Math.* 13 (1963), 775–1029.
+- R. H. Bruck and H. J. Ryser, The nonexistence of certain finite projective planes, *Canad. J. Math.* 1 (1949), 88–93.
+- C. Suetake, Projective planes and Hadamard designs, *RIMS Kôkyûroku* 1109 (1999), 90–100; *J. Combin. Theory Ser. A* 93 (2001), 93–111.
