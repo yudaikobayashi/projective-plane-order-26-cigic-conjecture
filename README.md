@@ -2,10 +2,10 @@
 
 **Main theorem (Corollary 1.3, Cigić's conjecture).** The full collineation group of a projective plane of order 26 is a {3, 5, 13}-group. In words: a projective plane of order 26, if it exists, has no collineation of order 23, and every prime dividing the order of its collineation group is 3, 5 or 13.
 
-Why it matters: the existence of a projective plane of order 26 is open. In 1986 V. Cigić showed that the collineation group is a {3, 5, 13, 23}-group and conjectured that 23 does not occur; we found no later work on it. We prove the conjecture, remove the elation of order 13, and show (Theorem 1.4) that the order of the collineation group is one of 11 numbers: 1, 3, 5, 9, 13, 15, 25, 27, 39, 75, 81.
+Why it matters: the existence of a projective plane of order 26 is open. In 1986 V. Cigić showed that the collineation group is a {3, 5, 13, 23}-group and conjectured that 23 does not occur; we found no later work on it in the literature we searched. We prove the conjecture, remove the elation of order 13, and show (Theorem 1.4) that the order of the collineation group is one of 11 numbers: 1, 3, 5, 9, 13, 15, 25, 27, 39, 75, 81.
 
 > **Status.** **Not peer reviewed.** All proofs are by hand (in the paper) and were re-derived and checked separately. The two ingredients from the companion repositories have their own status statements; the absence of collineations of order 23 was also confirmed by computer and by a Lean 4 formalization of its proof. Corollary 1.3 and Theorem 1.4 are formalized in Lean 4 in [`lean/`](lean/), with Cigić's 1986 results as explicit hypotheses (standard axioms only, no `sorry`).
-> We found no proof of Cigić's conjecture and no statement of Theorem 1.4 in the literature we could access.
+> We did not find a proof of Cigić's conjecture or a statement of Theorem 1.4 in the literature we searched (zbMATH and the web, December 2026). Corollary 1.2 is a consequence of older results (see Theorem 1.1 below).
 > Most derivations were made by AI (Claude, Anthropic) under the author's direction. The results do not decide whether a projective plane of order 26 exists.
 
 ## Terms
@@ -20,7 +20,7 @@ Why it matters: the existence of a projective plane of order 26 is open. In 1986
 
 Numbers as in the paper ([`paper/main.pdf`](paper/main.pdf)).
 
-- **Theorem 1.1** (from [projective-planes-order-2p-collineations](https://github.com/yudaikobayashi/projective-planes-order-2p-collineations), Theorem 1.1). If n ≡ 2 (mod 4), n > 2, a projective plane of order n has no group of elations of order n/2 with a common centre and axis. The paper includes a one-paragraph sketch (a Hadamard matrix of order n would arise).
+- **Theorem 1.1** (from [projective-planes-order-2p-collineations](https://github.com/yudaikobayashi/projective-planes-order-2p-collineations), Theorem 1.1). If n ≡ 2 (mod 4), n > 2, a projective plane of order n has no group of elations of order n/2 with a common centre and axis. The paper includes a one-paragraph sketch (a Hadamard matrix of order n would arise). It is the case n ≡ 2 (mod 4) of the count that Suetake (1999, 2001) made for n ≡ 0 (mod 4), where a Hadamard design arises. The result also follows from a theorem of Mann (1944) on Latin squares of side 4t + 2 with a subsquare of side 2t + 1, by the argument that Hughes (1957, *Illinois J. Math.*, §4) gives for n = 10.
 - **Corollary 1.2.** A projective plane of order 26 has no elation of order 13.
 - **Corollary 1.3 (Cigić's conjecture).** The collineation group of a projective plane of order 26 is a {3, 5, 13}-group. Proof: Cigić (1986) showed that G is a {3, 5, 13, 23}-group and that a collineation of order 23 fixes a subplane of order 3; there is no such collineation by [projective-planes-subplane-fixing-collineations](https://github.com/yudaikobayashi/projective-planes-subplane-fixing-collineations), Theorem 1.1 with m = 3.
 - **Theorem 1.4.** |G| ∈ {1, 3, 5, 9, 13, 15, 25, 27, 39, 75, 81}. More precisely, G is a 3-group of order at most 81, or G ≅ Z5, Z25, Z5², Z13, Z15, Z13 ⋊ Z3 (non-abelian) or Z5² ⋊ Z3.
@@ -28,7 +28,7 @@ Numbers as in the paper ([`paper/main.pdf`](paper/main.pdf)).
 
 **Remaining types** (what is not excluded): order 13, a semi-elation; order 5, a collineation fixing an antiflag (P, L) and 2, 12 or 22 points of L; order 3, an antiflag element or a Fano element. We do not know whether any of them, or any of the groups in Theorem 1.4 other than the trivial group, occurs.
 
-**Dependencies.** Cigić (1986) for the list of types of elements of prime order; Hughes (1957) for |G| odd; Feit–Thompson (1963) for solvability; the two companion repositories above. We could not read Hughes' original paper and took its statement from secondary accounts.
+**Dependencies.** Cigić (1986) for the list of types of elements of prime order; Hughes (1957) for |G| odd; Feit–Thompson (1963) for solvability; the two companion repositories above. Hughes' theorem is Theorem 3.2 with its Corollary (pp. 548–549) of the *Illinois J. Math.* paper; it is announced in the "Added in proof" of the *Trans. Amer. Math. Soc.* paper (p. 294). We read both.
 
 ## Contents
 
@@ -71,6 +71,7 @@ Paper and text: CC BY 4.0 (attribution required). Code and Lean: MIT. See [`LICE
 
 - V. Cigić, A study of the full collineation group of the projective plane of order 26, *Publ. Inst. Math. (Beograd) (N.S.)* 40(54) (1986), 153–159.
 - D. R. Hughes, Generalized incidence matrices over group algebras, *Illinois J. Math.* 1 (1957), 545–551; Collineations and generalized incidence matrices, *Trans. Amer. Math. Soc.* 86 (1957), 284–296.
+- H. B. Mann, On orthogonal Latin squares, *Bull. Amer. Math. Soc.* 50 (1944), 249–257.
 - W. Feit and J. G. Thompson, Solvability of groups of odd order, *Pacific J. Math.* 13 (1963), 775–1029.
 - R. H. Bruck and H. J. Ryser, The nonexistence of certain finite projective planes, *Canad. J. Math.* 1 (1949), 88–93.
-- C. Suetake, Projective planes and Hadamard designs, *RIMS Kôkyûroku* 1109 (1999), 90–100; *J. Combin. Theory Ser. A* 93 (2001), 93–111.
+- C. Suetake, Projective planes and Hadamard designs, *RIMS Kôkyûroku* 1109 (1999), 90–100; *J. Combin. Theory Ser. A* 93 (2001), 93–111 (only the opening part of the 1999 version read).
