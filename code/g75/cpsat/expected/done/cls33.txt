@@ -1,0 +1,1 @@
+RESULT cls33 INFEASIBLE cubes 528/8192 models 0 (this run) skipped 2605 splits 0 undecided_full_depth 0 cpsat 0.0s total 0.4s rem=2 ntc=2

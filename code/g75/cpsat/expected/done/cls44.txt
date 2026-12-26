@@ -1,0 +1,1 @@
+RESULT cls44 INFEASIBLE cubes 72/1024 models 1280 (this run) skipped 0 splits 60 undecided_full_depth 0 cpsat 17246.0s total 23001.5s rem=2 ntc=2

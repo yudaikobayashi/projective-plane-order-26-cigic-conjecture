@@ -1,0 +1,4 @@
+mine: 31960 solutions -> 1416 classes (224s) priority 0x40
+mine: transpose-closed: True; transpose classes: 714
+theirs: 1416 matrices -> 1416 classes
+mine - theirs: 0   theirs - mine: 0   common: 1416

@@ -1,0 +1,51 @@
+priority 0x40
+cls51 big cells 15 d0 4 cubes 16/256
+RESULT cls51 INFEASIBLE cubes 16/256 models 16 splits 0 cpsat 94.8s total 170.4s rem=2 ntc=2
+priority 0x40
+cls76 big cells 7 d0 4 cubes 24/384
+  progress cls76 solved 20 stack 4 split 0 236s
+RESULT cls76 INFEASIBLE cubes 24/384 models 24 splits 0 cpsat 190.4s total 289.9s rem=19 ntc=19
+cls63 big cells 15 d0 4 cubes 52/768
+  progress cls63 solved 20 stack 32 split 0 127s
+  progress cls63 solved 40 stack 12 split 0 257s
+RESULT cls63 INFEASIBLE cubes 52/768 models 52 splits 0 cpsat 108.9s total 343.2s rem=4 ntc=4
+cls84 big cells 12 d0 4 cubes 24/384
+  progress cls84 solved 20 stack 4 split 0 219s
+RESULT cls84 INFEASIBLE cubes 24/384 models 24 splits 0 cpsat 148.0s total 261.0s rem=4 ntc=4
+cls39 big cells 15 d0 4 cubes 52/768
+  progress cls39 solved 20 stack 32 split 0 130s
+  progress cls39 solved 40 stack 12 split 0 259s
+RESULT cls39 INFEASIBLE cubes 52/768 models 52 splits 0 cpsat 110.8s total 347.4s rem=6 ntc=6
+cls35 big cells 7 d0 4 cubes 24/384
+  progress cls35 solved 20 stack 4 split 0 396s
+RESULT cls35 INFEASIBLE cubes 24/384 models 24 splits 0 cpsat 363.8s total 476.9s rem=19 ntc=19
+cls75 big cells 13 d0 4 cubes 16/256
+  progress cls75 solved 20 stack 20 split 1 270s
+  progress cls75 solved 40 stack 24 split 2 520s
+  progress cls75 solved 60 stack 4 split 2 687s
+  progress cls75 solved 80 stack 8 split 3 892s
+RESULT cls75 INFEASIBLE cubes 16/256 models 88 splits 3 cpsat 599.1s total 1023.2s rem=2 ntc=2
+cls41 big cells 13 d0 4 cubes 16/256
+  progress cls41 solved 20 stack 12 split 1 353s
+  progress cls41 solved 40 stack 24 split 3 689s
+  progress cls41 solved 60 stack 20 split 4 966s
+  progress cls41 solved 80 stack 16 split 5 1256s
+  progress cls41 solved 100 stack 12 split 6 1532s
+  progress cls41 solved 120 stack 8 split 7 1823s
+RESULT cls41 INFEASIBLE cubes 16/256 models 128 splits 7 cpsat 1322.5s total 1934.8s rem=2 ntc=2
+cls79 big cells 15 d0 4 cubes 16/256
+RESULT cls79 INFEASIBLE cubes 16/256 models 16 splits 0 cpsat 342.0s total 411.3s rem=2 ntc=2
+cls53 big cells 14 d0 4 cubes 16/256
+RESULT cls53 INFEASIBLE cubes 16/256 models 16 splits 0 cpsat 234.3s total 308.0s rem=3 ntc=3
+cls82 big cells 14 d0 4 cubes 16/256
+RESULT cls82 INFEASIBLE cubes 16/256 models 16 splits 0 cpsat 270.7s total 344.8s rem=2 ntc=2
+cls32 big cells 12 d0 4 cubes 36/512
+  progress cls32 solved 20 stack 40 split 2 307s
+  progress cls32 solved 40 stack 32 split 3 658s
+  progress cls32 solved 60 stack 24 split 4 984s
+  progress cls32 solved 80 stack 16 split 5 1258s
+  progress cls32 solved 100 stack 8 split 6 1535s
+  progress cls32 solved 120 stack 0 split 7 1918s
+RESULT cls32 INFEASIBLE cubes 36/512 models 120 splits 7 cpsat 1371.0s total 1917.7s rem=2 ntc=2
+cls38 big cells 13 d0 4 cubes 16/256
+STOPPED by hand 06:08 (time budget)

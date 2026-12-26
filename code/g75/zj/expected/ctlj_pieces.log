@@ -1,0 +1,20 @@
+priority class = 0x40
+  seed 0: pieces 22, found in 22 piece(s), verified 22, nodes 6226
+  seed 1: pieces 22, found in 1 piece(s), verified 1, nodes 1726
+  seed 2: pieces 22, found in 1 piece(s), verified 1, nodes 1938
+  seed 3: pieces 22, found in 22 piece(s), verified 22, nodes 3592
+  seed 4: pieces 22, found in 22 piece(s), verified 22, nodes 2706
+  seed 5: pieces 22, found in 22 piece(s), verified 22, nodes 5544
+PIECES joint 410 P 22 first 1 tie 6 order 1: planted found and verified in 6 of 6 seeds
+priority class = 0x40
+  seed 0: pieces 7, found in 1 piece(s), verified 1, nodes 540
+  seed 1: pieces 7, found in 1 piece(s), verified 1, nodes 941
+  seed 2: pieces 7, found in 1 piece(s), verified 1, nodes 491
+  seed 3: pieces 7, found in 1 piece(s), verified 1, nodes 377
+PIECES single 97 P 7 first 0 tie 11 order 0: planted found and verified in 4 of 4 seeds
+priority class = 0x40
+  seed 0: pieces 8, found in 1 piece(s), verified 1, nodes 5957
+  seed 1: pieces 8, found in 8 piece(s), verified 8, nodes 872
+  seed 2: pieces 8, found in 1 piece(s), verified 1, nodes 14726
+  seed 3: pieces 8, found in 1 piece(s), verified 1, nodes 3066
+PIECES joint 123 P 8 first 0 tie 0 order 3: planted found and verified in 4 of 4 seeds

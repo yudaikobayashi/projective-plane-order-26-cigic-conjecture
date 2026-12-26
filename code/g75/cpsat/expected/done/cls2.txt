@@ -1,0 +1,1 @@
+RESULT cls2 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 66.9s total 133.1s rem=0 ntc=7

@@ -1,0 +1,1 @@
+RESULT cls69 INFEASIBLE cubes 528/8192 models 1440 (this run) skipped 0 splits 57 undecided_full_depth 0 cpsat 23083.3s total 30206.4s rem=1 ntc=1

@@ -1,0 +1,238 @@
+priority 0x40
+cls36 big cells 13 d0 4 TL 60 cubes 36/512 (resume: 0 infeasible, 0 split)
+  progress cls36 solved 20 skipped 0 stack 32 split 2 470s
+  progress cls36 solved 40 skipped 0 stack 28 split 4 870s
+  progress cls36 solved 60 skipped 0 stack 16 split 5 1261s
+  progress cls36 solved 80 skipped 0 stack 4 split 6 1644s
+  progress cls36 solved 100 skipped 0 stack 0 split 8 2223s
+RESULT cls36 INFEASIBLE cubes 36/512 models 100 (this run) skipped 0 splits 8 undecided_full_depth 0 cpsat 1756.1s total 2223.5s rem=4 ntc=4
+cls4 big cells 13 d0 4 TL 60 cubes 52/768 (resume: 0 infeasible, 0 split)
+  progress cls4 solved 20 skipped 0 stack 32 split 0 177s
+  progress cls4 solved 40 skipped 0 stack 28 split 1 462s
+  progress cls4 solved 60 skipped 0 stack 8 split 1 597s
+RESULT cls4 INFEASIBLE cubes 52/768 models 68 (this run) skipped 0 splits 1 undecided_full_depth 0 cpsat 361.5s total 667.5s rem=10 ntc=10
+cls57 big cells 12 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+  progress cls57 solved 20 skipped 0 stack 20 split 3 561s
+  progress cls57 solved 40 skipped 0 stack 0 split 3 1048s
+RESULT cls57 INFEASIBLE cubes 16/256 models 40 (this run) skipped 0 splits 3 undecided_full_depth 0 cpsat 862.6s total 1048.5s rem=2 ntc=2
+cls37 big cells 14 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls37 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 272.4s total 346.9s rem=2 ntc=2
+cls58 big cells 14 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+  progress cls58 solved 20 skipped 0 stack 12 split 1 378s
+  progress cls58 solved 40 skipped 0 stack 8 split 2 748s
+  progress cls58 solved 60 skipped 0 stack 20 split 4 1112s
+  progress cls58 solved 80 skipped 0 stack 16 split 5 1461s
+  progress cls58 solved 100 skipped 0 stack 12 split 6 1850s
+  progress cls58 solved 120 skipped 0 stack 24 split 8 2203s
+  progress cls58 solved 140 skipped 0 stack 4 split 8 2520s
+RESULT cls58 INFEASIBLE cubes 16/256 models 144 (this run) skipped 0 splits 8 undecided_full_depth 0 cpsat 1865.4s total 2573.6s rem=6 ntc=6
+cls74 big cells 12 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+  progress cls74 solved 20 skipped 0 stack 20 split 1 545s
+  progress cls74 solved 40 skipped 0 stack 24 split 2 771s
+  progress cls74 solved 60 skipped 0 stack 4 split 2 945s
+RESULT cls74 INFEASIBLE cubes 16/256 models 64 (this run) skipped 0 splits 2 undecided_full_depth 0 cpsat 779.4s total 1082.7s rem=4 ntc=4
+cls62 big cells 13 d0 4 TL 60 cubes 52/768 (resume: 0 infeasible, 0 split)
+  progress cls62 solved 20 skipped 0 stack 48 split 1 311s
+  progress cls62 solved 40 skipped 0 stack 44 split 2 737s
+  progress cls62 solved 60 skipped 0 stack 40 split 3 997s
+  progress cls62 solved 80 skipped 0 stack 20 split 3 1156s
+  progress cls62 solved 100 skipped 0 stack 16 split 4 1438s
+  progress cls62 solved 120 skipped 0 stack 12 split 5 1707s
+  progress cls62 solved 140 skipped 0 stack 8 split 6 2046s
+  progress cls62 solved 160 skipped 0 stack 4 split 7 2363s
+RESULT cls62 INFEASIBLE cubes 52/768 models 164 (this run) skipped 0 splits 7 undecided_full_depth 0 cpsat 1647.3s total 2434.1s rem=5 ntc=5
+cls45 big cells 13 d0 4 TL 60 cubes 52/768 (resume: 0 infeasible, 0 split)
+  progress cls45 solved 20 skipped 0 stack 48 split 1 344s
+  progress cls45 solved 40 skipped 0 stack 44 split 2 632s
+  progress cls45 solved 60 skipped 0 stack 40 split 3 969s
+  progress cls45 solved 80 skipped 0 stack 20 split 3 1139s
+  progress cls45 solved 100 skipped 0 stack 16 split 4 1392s
+  progress cls45 solved 120 skipped 0 stack 12 split 5 1756s
+RESULT cls45 INFEASIBLE cubes 52/768 models 132 (this run) skipped 0 splits 5 undecided_full_depth 0 cpsat 1241.6s total 1876.2s rem=4 ntc=4
+cls67 big cells 12 d0 4 TL 60 cubes 36/512 (resume: 0 infeasible, 0 split)
+  progress cls67 solved 20 skipped 0 stack 32 split 2 426s
+  progress cls67 solved 40 skipped 0 stack 28 split 4 790s
+  progress cls67 solved 60 skipped 0 stack 16 split 5 1107s
+  progress cls67 solved 80 skipped 0 stack 12 split 7 1514s
+  progress cls67 solved 100 skipped 0 stack 8 split 9 1883s
+RESULT cls67 INFEASIBLE cubes 36/512 models 116 (this run) skipped 0 splits 10 undecided_full_depth 0 cpsat 1669.6s total 2237.2s rem=4 ntc=4
+cls64 big cells 13 d0 4 TL 60 cubes 52/768 (resume: 0 infeasible, 0 split)
+  progress cls64 solved 20 skipped 0 stack 32 split 0 227s
+  progress cls64 solved 40 skipped 0 stack 28 split 1 616s
+  progress cls64 solved 60 skipped 0 stack 24 split 2 800s
+  progress cls64 solved 80 skipped 0 stack 4 split 2 1044s
+RESULT cls64 INFEASIBLE cubes 52/768 models 84 (this run) skipped 0 splits 2 undecided_full_depth 0 cpsat 729.1s total 1122.3s rem=2 ntc=2
+cls78 big cells 13 d0 4 TL 60 cubes 36/512 (resume: 0 infeasible, 0 split)
+  progress cls78 solved 20 skipped 0 stack 40 split 1 232s
+  progress cls78 solved 40 skipped 0 stack 20 split 1 595s
+  progress cls78 solved 60 skipped 0 stack 0 split 1 920s
+RESULT cls78 INFEASIBLE cubes 36/512 models 60 (this run) skipped 0 splits 1 undecided_full_depth 0 cpsat 643.2s total 919.7s rem=1 ntc=1
+cls44 big cells 10 d0 4 TL 60 cubes 72/1024 (resume: 0 infeasible, 0 split)
+  progress cls44 solved 20 skipped 0 stack 68 split 1 281s
+  progress cls44 solved 40 skipped 0 stack 64 split 2 899s
+  progress cls44 solved 60 skipped 0 stack 76 split 4 1462s
+  progress cls44 solved 80 skipped 0 stack 72 split 5 2027s
+  progress cls44 solved 100 skipped 0 stack 76 split 6 2443s
+  progress cls44 solved 120 skipped 0 stack 72 split 7 2791s
+  progress cls44 solved 140 skipped 0 stack 76 split 8 3149s
+  progress cls44 solved 160 skipped 0 stack 72 split 9 3593s
+  progress cls44 solved 180 skipped 0 stack 68 split 10 4068s
+  progress cls44 solved 200 skipped 0 stack 72 split 11 4541s
+  progress cls44 solved 220 skipped 0 stack 52 split 11 4812s
+  progress cls44 solved 240 skipped 0 stack 72 split 13 5355s
+  progress cls44 solved 260 skipped 0 stack 52 split 13 5560s
+  progress cls44 solved 280 skipped 0 stack 48 split 14 6010s
+  progress cls44 solved 300 skipped 0 stack 52 split 15 6251s
+  progress cls44 solved 320 skipped 0 stack 72 split 17 6783s
+  progress cls44 solved 340 skipped 0 stack 52 split 17 6956s
+  progress cls44 solved 360 skipped 0 stack 48 split 18 7392s
+  progress cls44 solved 380 skipped 0 stack 44 split 19 7942s
+  progress cls44 solved 400 skipped 0 stack 56 split 21 8555s
+  progress cls44 solved 420 skipped 0 stack 52 split 22 9070s
+  progress cls44 solved 440 skipped 0 stack 56 split 23 9389s
+  progress cls44 solved 460 skipped 0 stack 36 split 23 9663s
+  progress cls44 solved 480 skipped 0 stack 32 split 24 9822s
+  progress cls44 solved 500 skipped 0 stack 36 split 25 10117s
+  progress cls44 solved 520 skipped 0 stack 40 split 26 10392s
+  progress cls44 solved 540 skipped 0 stack 20 split 26 10622s
+  progress cls44 solved 560 skipped 0 stack 40 split 28 10992s
+  progress cls44 solved 580 skipped 0 stack 44 split 29 11243s
+  progress cls44 solved 600 skipped 0 stack 24 split 29 11577s
+  progress cls44 solved 620 skipped 0 stack 44 split 31 12035s
+  progress cls44 solved 640 skipped 0 stack 24 split 31 12271s
+  progress cls44 solved 660 skipped 0 stack 44 split 33 12613s
+  progress cls44 solved 680 skipped 0 stack 48 split 34 12954s
+  progress cls44 solved 700 skipped 0 stack 28 split 34 13225s
+  progress cls44 solved 720 skipped 0 stack 32 split 35 13501s
+  progress cls44 solved 740 skipped 0 stack 28 split 36 13983s
+  progress cls44 solved 760 skipped 0 stack 32 split 37 14316s
+  progress cls44 solved 780 skipped 0 stack 28 split 38 14837s
+  progress cls44 solved 800 skipped 0 stack 32 split 39 15243s
+  progress cls44 solved 820 skipped 0 stack 28 split 40 15738s
+  progress cls44 solved 840 skipped 0 stack 8 split 40 15989s
+  progress cls44 solved 860 skipped 0 stack 28 split 42 16347s
+  progress cls44 solved 880 skipped 0 stack 32 split 43 16692s
+  progress cls44 solved 900 skipped 0 stack 36 split 44 17031s
+  progress cls44 solved 920 skipped 0 stack 16 split 44 17224s
+  progress cls44 solved 940 skipped 0 stack 20 split 45 17517s
+  progress cls44 solved 960 skipped 0 stack 40 split 47 17845s
+  progress cls44 solved 980 skipped 0 stack 20 split 47 18071s
+  progress cls44 solved 1000 skipped 0 stack 24 split 48 18316s
+  progress cls44 solved 1020 skipped 0 stack 28 split 49 18623s
+  progress cls44 solved 1040 skipped 0 stack 32 split 50 18867s
+  progress cls44 solved 1060 skipped 0 stack 12 split 50 19140s
+  progress cls44 solved 1080 skipped 0 stack 32 split 52 19549s
+  progress cls44 solved 1100 skipped 0 stack 12 split 52 19899s
+  progress cls44 solved 1120 skipped 0 stack 8 split 53 20355s
+  progress cls44 solved 1140 skipped 0 stack 12 split 54 20670s
+  progress cls44 solved 1160 skipped 0 stack 32 split 56 21165s
+  progress cls44 solved 1180 skipped 0 stack 12 split 56 21348s
+  progress cls44 solved 1200 skipped 0 stack 32 split 58 21894s
+  progress cls44 solved 1220 skipped 0 stack 36 split 59 22237s
+  progress cls44 solved 1240 skipped 0 stack 16 split 59 22420s
+  progress cls44 solved 1260 skipped 0 stack 20 split 60 22752s
+  progress cls44 solved 1280 skipped 0 stack 0 split 60 23002s
+RESULT cls44 INFEASIBLE cubes 72/1024 models 1280 (this run) skipped 0 splits 60 undecided_full_depth 0 cpsat 17246.0s total 23001.5s rem=2 ntc=2
+cls33 big cells 9 d0 6 TL 120 cubes 528/8192 (resume: 0 infeasible, 0 split)
+  progress cls33 solved 20 skipped 0 stack 540 split 1 595s
+  progress cls33 solved 40 skipped 0 stack 520 split 1 845s
+  progress cls33 solved 60 skipped 0 stack 500 split 1 1706s
+  progress cls33 solved 80 skipped 0 stack 512 split 2 2140s
+  progress cls33 solved 100 skipped 0 stack 524 split 3 2533s
+  progress cls33 solved 120 skipped 0 stack 504 split 3 2795s
+  progress cls33 solved 140 skipped 0 stack 516 split 4 3243s
+  progress cls33 solved 160 skipped 0 stack 496 split 4 3472s
+  progress cls33 solved 180 skipped 0 stack 508 split 5 3898s
+  progress cls33 solved 200 skipped 0 stack 520 split 6 4248s
+  progress cls33 solved 220 skipped 0 stack 500 split 6 4470s
+  progress cls33 solved 240 skipped 0 stack 480 split 6 5005s
+  progress cls33 solved 260 skipped 0 stack 492 split 7 5424s
+  progress cls33 solved 280 skipped 0 stack 504 split 8 5881s
+  progress cls33 solved 300 skipped 0 stack 484 split 8 6146s
+  progress cls33 solved 320 skipped 0 stack 496 split 9 6586s
+  progress cls33 solved 340 skipped 0 stack 476 split 9 6892s
+  progress cls33 solved 360 skipped 0 stack 488 split 10 7208s
+  progress cls33 solved 380 skipped 0 stack 500 split 11 7691s
+  progress cls33 solved 400 skipped 0 stack 480 split 11 7925s
+  progress cls33 solved 420 skipped 0 stack 460 split 11 8601s
+  progress cls33 solved 440 skipped 0 stack 440 split 11 8995s
+  progress cls33 solved 460 skipped 0 stack 420 split 11 9415s
+  progress cls33 solved 480 skipped 0 stack 400 split 11 9990s
+  progress cls33 solved 500 skipped 0 stack 380 split 11 10582s
+  progress cls33 solved 520 skipped 0 stack 392 split 12 11210s
+  progress cls33 solved 540 skipped 0 stack 372 split 12 11646s
+  progress cls33 solved 560 skipped 0 stack 384 split 13 12188s
+  progress cls33 solved 580 skipped 0 stack 364 split 13 12575s
+  progress cls33 solved 600 skipped 0 stack 376 split 14 13013s
+  progress cls33 solved 620 skipped 0 stack 356 split 14 13346s
+  progress cls33 solved 640 skipped 0 stack 368 split 15 13799s
+  progress cls33 solved 660 skipped 0 stack 348 split 15 14235s
+  progress cls33 solved 680 skipped 0 stack 360 split 16 14757s
+  progress cls33 solved 700 skipped 0 stack 340 split 16 15289s
+  progress cls33 solved 720 skipped 0 stack 352 split 17 16099s
+  progress cls33 solved 740 skipped 0 stack 332 split 17 16296s
+  progress cls33 solved 760 skipped 0 stack 312 split 17 17017s
+  progress cls33 solved 780 skipped 0 stack 324 split 18 17754s
+  progress cls33 solved 800 skipped 0 stack 304 split 18 18041s
+  progress cls33 solved 820 skipped 0 stack 316 split 19 18615s
+  progress cls33 solved 840 skipped 0 stack 296 split 19 19040s
+  progress cls33 solved 860 skipped 0 stack 308 split 20 19767s
+  progress cls33 solved 880 skipped 0 stack 320 split 21 20283s
+  progress cls33 solved 900 skipped 0 stack 300 split 21 20721s
+  progress cls33 solved 920 skipped 0 stack 312 split 22 21232s
+  progress cls33 solved 940 skipped 0 stack 292 split 22 21606s
+  progress cls33 solved 960 skipped 0 stack 304 split 23 22129s
+  progress cls33 solved 980 skipped 0 stack 284 split 23 22640s
+  progress cls33 solved 1000 skipped 0 stack 296 split 24 23241s
+  progress cls33 solved 1020 skipped 0 stack 308 split 25 23825s
+  progress cls33 solved 1040 skipped 0 stack 288 split 25 24143s
+  progress cls33 solved 1060 skipped 0 stack 300 split 26 24692s
+  progress cls33 solved 1080 skipped 0 stack 280 split 26 25047s
+  progress cls33 solved 1100 skipped 0 stack 292 split 27 25535s
+  progress cls33 solved 1120 skipped 0 stack 272 split 27 25936s
+  progress cls33 solved 1140 skipped 0 stack 284 split 28 26447s
+  progress cls33 solved 1160 skipped 0 stack 264 split 28 26952s
+  progress cls33 solved 1180 skipped 0 stack 276 split 29 27870s
+  progress cls33 solved 1200 skipped 0 stack 256 split 29 28336s
+  progress cls33 solved 1220 skipped 0 stack 268 split 30 29054s
+  progress cls33 solved 1240 skipped 0 stack 280 split 31 29562s
+  progress cls33 solved 1260 skipped 0 stack 260 split 31 30007s
+  progress cls33 solved 1280 skipped 0 stack 272 split 32 30500s
+  progress cls33 solved 1300 skipped 0 stack 252 split 32 30968s
+  progress cls33 solved 1320 skipped 0 stack 264 split 33 31409s
+  progress cls33 solved 1340 skipped 0 stack 244 split 33 31756s
+  progress cls33 solved 1360 skipped 0 stack 256 split 34 32356s
+  progress cls33 solved 1380 skipped 0 stack 236 split 34 32718s
+  progress cls33 solved 1400 skipped 0 stack 248 split 35 33085s
+  progress cls33 solved 1420 skipped 0 stack 260 split 36 33585s
+  progress cls33 solved 1440 skipped 0 stack 240 split 36 34008s
+  progress cls33 solved 1460 skipped 0 stack 252 split 37 34479s
+  progress cls33 solved 1480 skipped 0 stack 232 split 37 34842s
+  progress cls33 solved 1500 skipped 0 stack 244 split 38 35359s
+  progress cls33 solved 1520 skipped 0 stack 224 split 38 35656s
+  progress cls33 solved 1540 skipped 0 stack 236 split 39 35983s
+  progress cls33 solved 1560 skipped 0 stack 248 split 40 36507s
+  progress cls33 solved 1580 skipped 0 stack 228 split 40 36909s
+  progress cls33 solved 1600 skipped 0 stack 240 split 41 37353s
+  progress cls33 solved 1620 skipped 0 stack 220 split 41 37703s
+  progress cls33 solved 1640 skipped 0 stack 200 split 41 38553s
+  progress cls33 solved 1660 skipped 0 stack 212 split 42 39373s
+  progress cls33 solved 1680 skipped 0 stack 192 split 42 39821s
+  progress cls33 solved 1700 skipped 0 stack 204 split 43 40491s
+  progress cls33 solved 1720 skipped 0 stack 184 split 43 40770s
+  progress cls33 solved 1740 skipped 0 stack 164 split 43 41276s
+  progress cls33 solved 1760 skipped 0 stack 176 split 44 41857s
+  progress cls33 solved 1780 skipped 0 stack 188 split 45 42308s
+  progress cls33 solved 1800 skipped 0 stack 168 split 45 42609s
+  progress cls33 solved 1820 skipped 0 stack 148 split 45 43256s
+  progress cls33 solved 1840 skipped 0 stack 160 split 46 43725s
+  progress cls33 solved 1860 skipped 0 stack 172 split 47 44160s
+  progress cls33 solved 1880 skipped 0 stack 152 split 47 44463s
+  progress cls33 solved 1900 skipped 0 stack 164 split 48 44875s
+  progress cls33 solved 1920 skipped 0 stack 144 split 48 45212s
+  progress cls33 solved 1940 skipped 0 stack 156 split 49 45723s
+--- restart w1 after helper meet Thu Dec 17 05:59:42 TST 2026
+priority 0x40
+cls33 big cells 9 d0 6 TL 120 cubes 528/8192 (resume: 2605 infeasible, 67 split)
+RESULT cls33 INFEASIBLE cubes 528/8192 models 0 (this run) skipped 2605 splits 0 undecided_full_depth 0 cpsat 0.0s total 0.4s rem=2 ntc=2
+worker w1 exit

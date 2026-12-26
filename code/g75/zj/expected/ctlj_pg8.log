@@ -1,0 +1,17 @@
+priority class = 0x40
+A7 rows only: real K satisfies D = 8δ + E: True
+  pg8_A7_rows | sym: found 1 nodes 282 time 0.00 | Tsym 6 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 6 nodes 1069 time 0.00 sols 6 verified True classes 1 same set True
+  pg8_A7_rows fakes 20 contradiction 20 found 0 (all solutions verified against the fake target: 0)
+A7 joint: fixed rows 7 fixed cols 7 cells 42 real K satisfies both sides: True
+  pg8_A7_joint | sym: found 1 nodes 289 time 0.00 | Tsym 6 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 18 nodes 1178 time 0.00 sols 18 verified True classes 1 same set True
+  pg8_A7_joint fakes 20 contradiction 20 found 0 (all solutions verified against the fake target: 0)
+B rows only: real K satisfies D = 8δ + E: True
+  pg8_B_rows | sym: found 4 nodes 24 time 0.00 | Tsym 6 | sols 4 verified True classes 4 nodup True | real found True | nosym: found 72 nodes 152 time 0.00 sols 72 verified True classes 4 same set True
+  pg8_B_rows fakes 20 contradiction 0 found 20 (all solutions verified against the fake target: 20)
+B joint: fixed rows 4 fixed cols 4 cells 24 real K satisfies both sides: True
+  pg8_B_joint | sym: found 16 nodes 70 time 0.00 | Tsym 6 | sols 16 verified True classes 16 nodup True | real found True | nosym: found 2592 nodes 5122 time 0.02 sols 2592 verified True classes 16 same set True
+  pg8_B_joint fakes 20 contradiction 0 found 20 (all solutions verified against the fake target: 20)
+A1 rows only: real K satisfies D = 8δ + E: True
+  pg8_A1_rows | sym: found 1 nodes 4 time 0.00 | Tsym 6 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2 nodes 5 time 0.00 sols 2 verified True classes 1 same set True
+A1 joint: fixed rows 1 fixed cols 1 cells 5 real K satisfies both sides: True
+  pg8_A1_joint | sym: found 1 nodes 6 time 0.00 | Tsym 6 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2 nodes 7 time 0.00 sols 2 verified True classes 1 same set True

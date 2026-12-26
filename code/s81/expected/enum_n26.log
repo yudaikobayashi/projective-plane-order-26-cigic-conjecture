@@ -1,0 +1,8 @@
+a0=2: 2 c-vectors
+pair a0=2 c#0 w#0
+pair a0=2 c#0 w#1
+pair a0=2 c#1 w#0
+pair a0=2 c#1 w#1
+a0=5: 1 c-vectors
+pair a0=5 c#0 w#0
+leaves 4356 nodes 76428

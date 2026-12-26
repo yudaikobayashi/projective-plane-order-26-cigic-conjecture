@@ -1,0 +1,1 @@
+RESULT cls20 INFEASIBLE cubes 52/768 models 52 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 105.2s total 315.1s rem=0 ntc=10

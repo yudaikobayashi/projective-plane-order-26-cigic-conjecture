@@ -12,6 +12,8 @@
 \newtheorem{remark}[theorem]{Remark}
 
 \newcommand{\repourl}{https://github.com/yudaikobayashi/projective-plane-order-26-cigic-conjecture}
+\newcommand{\Tr}{\operatorname{Tr}_\alpha}
+\newcommand{\uE}{\underline{E}}
 \title{Cigi\'c's conjecture and the collineation group\\ of a projective plane of order 26}
 \author{Yudai Kobayashi}
 \date{December 2026\\[4pt]\small Not peer reviewed. \url{\repourl}}
@@ -20,7 +22,7 @@
 \maketitle
 
 \begin{abstract}
-Cigi\'c (1986) showed that the full collineation group $G$ of a projective plane of order $26$ is a $\{3,5,13,23\}$-group and conjectured that it is a $\{3,5,13\}$-group. Using two companion notes (no collineation of order $23$ fixing a subplane of order $3$; no elation of order $p$ in a plane of order $2p$), we record that the conjecture holds and that a plane of order $26$ has no elation of order $13$. We then show, by group-theoretic arguments on the remaining types of elements of prime order, that $|G|\in\{1,3,5,9,13,15,25,27,39,75,81\}$.
+Cigi\'c (1986) showed that the full collineation group $G$ of a projective plane of order $26$ is a $\{3,5,13,23\}$-group and conjectured that it is a $\{3,5,13\}$-group. Using two companion notes (no collineation of order $23$ fixing a subplane of order $3$; no elation of order $p$ in a plane of order $2p$), we record that the conjecture holds and that a plane of order $26$ has no elation of order $13$. We then show, by group-theoretic arguments on the remaining types of elements of prime order, that $|G|\in\{1,3,5,9,13,15,25,27,39,75,81\}$. With the help of a computer we remove two further cases: the plane has no collineation group of order $81$, and a collineation group of order $75$ (necessarily $\mathbb Z_5^2\rtimes\mathbb Z_3$) has no element of order $3$ that permutes the three fixed points of its subgroup $\mathbb Z_5^2$ and fixes a subplane of order $2$. Hence $|G|\in\{1,3,5,9,13,15,25,27,39,75\}$.
 \end{abstract}
 
 \noindent\textbf{How to cite.} Y.~Kobayashi, \emph{Cigi\'c's conjecture and the collineation group of a projective plane of order 26}, 2026, \url{\repourl} (not peer reviewed).
@@ -55,7 +57,19 @@ From these types we obtain several restrictions on $G$ (Section~\ref{s:group}); 
 $|G|\in\{1,3,5,9,13,15,25,27,39,75,81\}$. More precisely, $G$ is a $3$-group of order at most $81$, or $G\cong\mathbb Z_5$, $\mathbb Z_{25}$, $\mathbb Z_5^2$, $\mathbb Z_{13}$, $\mathbb Z_{15}$, $\mathbb Z_{13}\rtimes\mathbb Z_3$ (non-abelian) or $\mathbb Z_5^2\rtimes\mathbb Z_3$.
 \end{theorem}
 
-\emph{Status.} All proofs are by hand; each was re-derived and checked separately. The companion notes~\cite{K1,K2} have their own status statements; the non-existence of collineations of order $23$ was also confirmed by computer and by a Lean~4 formalisation of its proof. We use Hughes' theorem that $|G|$ is odd, the Feit--Thompson theorem, and Cigi\'c's list of types; Hughes' theorem is \cite[Theorem~3.2 and Corollary, pp.~548--549]{Hug}, announced in~\cite[p.~294, Added in proof]{HugT}. Most derivations were made by AI (Claude, Anthropic) under the author's direction. We did not find a proof of Cigi\'c's conjecture or a statement of Theorem~\ref{t:order} in the literature we searched; Corollary~\ref{c:elation} is a consequence of older results (Section~\ref{s:elation}). The results do not decide whether a projective plane of order $26$ exists.
+Two cases of Theorem~\ref{t:order} are removed with the help of a computer (Sections~\ref{s:81} and~\ref{s:75}). By Theorem~\ref{t:five}(1), the elements of order $5$ of a subgroup $E\cong\mathbb Z_5^2$ fix a common triangle $T$; an element $\rho$ of order $3$ normalising $E$ either fixes the three vertices of $T$ (\emph{type~B}), or permutes them cyclically and is an antiflag element (\emph{type~A1}) or a Fano element (\emph{type~A7}) (Lemma~\ref{l:types}).
+
+\begin{theorem}[computer-assisted]\label{t:comp}
+\begin{enumerate}
+\item A projective plane of order $26$ has no collineation group of order $81$.
+\item If $H$ is a collineation group of order $75$ of a projective plane of order $26$, then $H\cong\mathbb Z_5^2\rtimes\mathbb Z_3$ and the elements of order $3$ of $H$ are of type~B or type~A1.
+\end{enumerate}
+Consequently $|G|\in\{1,3,5,9,13,15,25,27,39,75\}$: $G$ is a $3$-group of order at most $27$, or one of the groups $\mathbb Z_5$, $\mathbb Z_{25}$, $\mathbb Z_5^2$, $\mathbb Z_{13}$, $\mathbb Z_{15}$, $\mathbb Z_{13}\rtimes\mathbb Z_3$, or $\mathbb Z_5^2\rtimes\mathbb Z_3$ with elements of order $3$ of type~B or~A1.
+\end{theorem}
+
+\emph{Status.} All proofs of Sections~\ref{s:elation} and~\ref{s:group} are by hand; each was re-derived and checked separately. The companion notes~\cite{K1,K2} have their own status statements; the non-existence of collineations of order $23$ was also confirmed by computer and by a Lean~4 formalisation of its proof. We use Hughes' theorem that $|G|$ is odd, the Feit--Thompson theorem, and Cigi\'c's list of types; Hughes' theorem is \cite[Theorem~3.2 and Corollary, pp.~548--549]{Hug}, announced in~\cite[p.~294, Added in proof]{HugT}. Most derivations were made by AI (Claude, Anthropic) under the author's direction. We did not find a proof of Cigi\'c's conjecture or a statement of Theorem~\ref{t:order} or Theorem~\ref{t:comp} in the literature we searched; Corollary~\ref{c:elation} is a consequence of older results (Section~\ref{s:elation}). The results do not decide whether a projective plane of order $26$ exists.
+
+Theorem~\ref{t:comp} is computer-assisted. In both parts, the reduction to a finite search is proved by hand (Lemmas~\ref{l:s81}--\ref{l:fourier} and~\ref{l:types}--\ref{l:sym75}); the searches are exhaustive and report a contradiction (no solution) for every case. For part~(2), every case was settled by two independently written programs (a dedicated search and a CP-SAT model), and the input list of $1416$ matrices was enumerated by two independent programs with identical results. For part~(1), the final search over all $3640$ candidates was carried out by one program; a second, independently written program reproduced its results on a sample, and the intermediate steps were re-implemented on samples (Section~\ref{s:81check}). The list of $3640$ candidates was enumerated by two independent programs with identical results. Positive controls (real planes of order $8$ and planted solutions) were run for every search program. The deduction of Theorem~\ref{t:comp} from the two computations is formalised in Lean~4 (\texttt{lean/}, \texttt{Order26.theorem\_1\_5\_81}; standard axioms only): its hypotheses are Cigi\'c's results and two statements, \texttt{Computation81} and \texttt{Computation75}, which say that the finite systems of Sections~\ref{s:81} and~\ref{s:75} have no solution. So the reductions of Sections~\ref{s:81} and~\ref{s:75} are checked in Lean; the searches themselves, and the correctness of the programs (their canonical forms and class representatives), are not.
 
 \section{Elations and Cigi\'c's conjecture}\label{s:elation}
 
@@ -130,11 +144,179 @@ If $|M|=25$, all elements of order $5$ of $M$ have $k=2$ (Theorem~\ref{t:five}),
 (d) Otherwise $G$ is a $3$-group, a $5$-group or a $13$-group, of order at most $81$, $25$, $13$ by Theorems~\ref{t:three}, \ref{t:five} and~\ref{t:13}. \qed
 
 \begin{remark}
-We do not know whether the cases $|S|=81$ (where $S$ fixes an antiflag $(P,L)$ and is transitive on $L$), $\mathbb Z_3^2$ with $t=3$, $\mathbb Z_{13}\rtimes\mathbb Z_3$, $\mathbb Z_{15}$, $\mathbb Z_5^2\rtimes\mathbb Z_3$, or any single remaining type of order $3$, $5$ or $13$ occur.
+By hand we could not decide the cases $|S|=81$ (where $S$ fixes an antiflag $(P,L)$ and is transitive on $L$) and $\mathbb Z_5^2\rtimes\mathbb Z_3$; they are treated with a computer in Sections~\ref{s:81} and~\ref{s:75}. We do not know whether the cases $\mathbb Z_3^2$ with $t=3$, $\mathbb Z_{13}\rtimes\mathbb Z_3$, $\mathbb Z_{15}$, $\mathbb Z_5^2\rtimes\mathbb Z_3$ of type~B or~A1, or any single remaining type of order $3$, $5$ or $13$ occur.
 \end{remark}
 
+\section{Orbit matrices}\label{s:orbit}
+
+Sections~\ref{s:81} and~\ref{s:75} use the following standard counting. Let a group $X$ of collineations act on the plane. For a point orbit $O$ and a line orbit $\Lambda$ let $a(O,\Lambda)$ be the number of points of $O$ on one line of $\Lambda$, and $b(O,\Lambda)=|\Lambda|\,a(O,\Lambda)/|O|$ the number of lines of $\Lambda$ through one point of $O$. Counting, for a fixed point $p\in O$, the pairs (line through $p$, point of $O'$ on it) gives
+\begin{equation}\label{e:oe}
+\sum_\Lambda b(O,\Lambda)\,a(O',\Lambda)=|O'|+26\,[O=O'],
+\end{equation}
+and dually for lines. We call an orbit \emph{regular} if $X$ acts regularly on it. If $O$ and $\Lambda$ are regular and $|O|=|\Lambda|=|X|$, then $b(O,\Lambda)=a(O,\Lambda)$.
+
+\section{Collineation groups of order 81}\label{s:81}
+
+In this section $S$ is a collineation group of order $81$. By the proof of Theorem~\ref{t:three}(3), an element $z\in Z(S)$ of order $3$ is an antiflag element with fixed point $P$ and fixed line $L$, $S$ fixes $P$ and $L$, $S$ is transitive on the $27$ points of $L$, and the stabiliser of a point of $L$ has order $3$. We call a subgroup of order $3$ generated by a Fano element a \emph{Fano subgroup}.
+
+\begin{lemma}\label{l:s81}
+\begin{enumerate}
+\item An antiflag element of $S$ fixes only $P$ and $L$. A Fano element $x\in S$ fixes $P$; its subplane $\mathrm{Fix}(x)$ has $L$ as a line, and consists of $P$, three points of $L$ and three further points; dually it has $L$, three lines through $P$ and three further lines.
+\item The stabilisers of the points of $L$ are the Fano subgroups of $S$; there are $9$ of them, all conjugate in $S$, each with normaliser $\langle x,z\rangle$ of order $9$ ($x$ a generator).
+\item $S$ has nilpotency class $3$, $\Phi:=\Phi(S)=[S,S]$ has order $9$, $Z(S)=\langle z\rangle\le\Phi$, and for a Fano element $x$ the Fano elements of $S$ are exactly the $18$ elements of $x\Phi\cup x^{-1}\Phi$. So $N:=\langle x\rangle\Phi$ is a normal subgroup of order $27$ containing all Fano elements, and $\Phi$ contains none.
+\item The point orbits of $S$ are $\{P\}$, $L$, an orbit $\Omega$ of $27$ points (the points $\ne P$ fixed by a Fano element), and eight regular orbits $R_1,\dots,R_8$. Dually the line orbits are $\{L\}$, the $27$ lines through $P$, an orbit $\Lambda$ of $27$ lines, and eight regular orbits $T_1,\dots,T_8$. The stabiliser of a point of $\Omega$ or a line of $\Lambda$ is a Fano subgroup. Every line through $P$ contains exactly one point of $\Omega$; a line $f\in\Lambda$ contains one point of $L$, and $a_0:=|f\cap\Omega|\equiv2\pmod3$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) $S$ fixes $P$ and $L$, hence so does every element of $S$; an antiflag element fixes only one point and one line. $\mathrm{Fix}(x)$ is a subplane of order $2$ containing $P$ and the line $L$; a Fano plane has $3$ points on a line and $3$ lines through a point.
+(2) By (1) and the facts recalled above, the stabiliser of $R\in L$ has order $3$ and is generated by an element fixing $P$ and $R$, hence by a Fano element; conversely a Fano subgroup fixes exactly $3$ points of $L$, so it is the stabiliser of each of them. Hence there are $27/3=9$ Fano subgroups, conjugate since $S$ is transitive on $L$, and $|N_S(\langle x\rangle)|=81/9=9$. As $z\notin\langle x\rangle$ commutes with $x$, $\langle x,z\rangle\le C_S(x)\le N_S(\langle x\rangle)$, and all three have order $9$.
+(3) $x$ has $|S:C_S(x)|=9$ conjugates, all in $x[S,S]$. If $S$ had class at most $2$, then $[S,S]\le Z(S)$, so $|Z(S)|\ge9$ and $\langle x\rangle Z(S)\le C_S(x)$ would have order $\ge27$. So $S$ has class $3$ (the maximum for order $81$). Then $|S:[S,S]|\ge9$ (a $p$-group with cyclic abelianisation is cyclic) and $|[S,S]|\ge|\gamma_3(S)|\cdot3\ge9$, so $|[S,S]|=9$; as $[S,S]\le\Phi(S)$ and $|S:\Phi(S)|\ge9$, $\Phi=[S,S]$. If $|Z(S)|\ge9$, $S/Z(S)$ would be abelian; so $Z(S)=\langle z\rangle=\gamma_3(S)\le\Phi$. Now $x^S\subseteq x\Phi$ and both have $9$ elements, so $x^S=x\Phi$, and likewise $(x^{-1})^S=x^{-1}\Phi$. Every Fano element generates a conjugate of $\langle x\rangle$, so it lies in $x^S\cup(x^{-1})^S$. Since $S/\Phi$ is elementary abelian, $N=\Phi\cup x\Phi\cup x^{-1}\Phi$ is a subgroup of index $3$.
+(4) Let $q\notin L\cup\{P\}$ have a non-trivial stabiliser $S_q$. By (1) its elements of order $3$ are Fano elements. As in the proof of Theorem~\ref{t:three}(3), $|S_q|\ge9$ would give a cyclic subgroup of order $9$ with a Fano cube or a $\mathbb Z_3^2$ with $t=4$; so $S_q$ is a Fano subgroup. Each of the $9$ Fano subgroups fixes $3$ such points (by (1)), so there are $27$ of them; $N_S(\langle x\rangle)/\langle x\rangle$ permutes the three fixed points of $x$ off $L\cup\{P\}$ without fixed point (a fixed one would have stabiliser of order $9$), so with (2) these $27$ points form one orbit $\Omega$. The remaining $703-1-27-27=648$ points lie in orbits of length $81$. The dual argument applies to lines. A line $m$ through $P$ meets $L$ in a point $R$, and $S_m=S_R=\langle x_R\rangle$. A point $\omega\in\Omega\cap m$ has a stabiliser fixing $P$ and $\omega$, hence $m$, so it equals $\langle x_R\rangle$; and $\mathrm{Fix}(x_R)$ has exactly one point off $L\cup\{P\}$ on each of its lines through $P$. A line $f\in\Lambda$ with stabiliser $\langle x\rangle$ is a line of $\mathrm{Fix}(x)$ not through $P$; it contains one point of $L$ and two points of $\Omega$ fixed by $x$, and the other points of $\Omega$ on $f$ form $\langle x\rangle$-orbits of length $3$.
+\end{proof}
+
+\subsection{The orbit matrix of \texorpdfstring{$S$}{S}}\label{s:81S}
+Let $A_{ij}=a(R_i,T_j)$ ($8\times8$), $c_i=b(R_i,\Lambda)=a(R_i,\Lambda)/3$ and $w_j=a(\Omega,T_j)$. Equation~\eqref{e:oe} for the pairs of orbits listed in Lemma~\ref{l:s81}(4) and its dual give (with $\delta$ the Kronecker symbol)
+\begin{gather*}
+3\textstyle\sum_ic_i=26-a_0,\quad 3\sum_ic_i^2=52-a_0^2,\quad c_i+\sum_jA_{ij}=26,\quad \sum_jA_{ij}w_j=26-a_0c_i,\\
+\textstyle\sum_jA_{ij}A_{kj}=78+26\delta_{ik}-3c_ic_k,
+\end{gather*}
+and the same equations for the columns with $w$ in place of $c$. For instance, for $p\in R_i$ the line $Pp$ contains $3$ points of $R_k$, each of the $c_i$ lines of $\Lambda$ through $p$ contains $3c_k$ points of $R_k$, and each of the $A_{ij}$ lines of $T_j$ through $p$ contains $A_{kj}$ of them; the total is $81+26\delta_{ik}$. The first two equations come from a line $f\in\Lambda$: its points are one point of $L$ (on one line of $\Lambda$), $a_0$ points of $\Omega$ (each on $a_0$ lines of $\Lambda$) and $3c_i$ points of each $R_i$. In particular $a_0\in\{2,5\}$.
+
+\emph{Computation 1.} The program \texttt{orbmat3.py} enumerates all non-negative integer solutions $(a_0,c,w,A)$ of these equations up to permuting the $R_i$ and the $T_j$: there are $3640$ of them (in $475$\,s). For $n=8$ (a group of order $27=3(n+1)$ with the same orbit structure acts on $\mathrm{PG}(2,8)$), the same program finds exactly one solution, the orbit matrix of $\mathrm{PG}(2,8)$.
+
+\subsection{Refinement to \texorpdfstring{$N$}{N}}
+The $N$-orbits are: $\{P\}$; $L$ splits into three orbits $A^0,A^1,A^2$ of $9$ points, $\Omega$ into $W^0,W^1,W^2$, the lines through $P$ into $\Pi^0,\Pi^1,\Pi^2$, and $\Lambda$ into $\Lambda^0,\Lambda^1,\Lambda^2$, where the upper index $c$ is the $N$-conjugacy class of the stabilising Fano subgroup (by Lemma~\ref{l:s81}(2),(3), $N\cap N_S(\langle x\rangle)=\langle x,z\rangle$, so the $9$ Fano subgroups form three $N$-classes of size $3$). Each $R_i$ splits into three regular $N$-orbits of $27$ points, and each $T_j$ into three of $27$ lines. The \emph{type} $t(R)$ of a regular $N$-orbit $R$ is the class of the stabiliser of the line $Pp$, $p\in R$; the type of a regular line orbit $T$ is the class of the stabiliser of the point $\ell\cap L$, $\ell\in T$. Fix $\sigma\in S\setminus N$. Then $\sigma$ permutes the three classes cyclically, and we number them so that $\sigma$ maps class $c$ to class $c+1$ (indices mod $3$).
+
+For a regular point orbit $R$ and a regular line orbit $T$ of $N$ let $m(R,T)=a(R,T)$, $k_c(R)=a(R,\Lambda^c)/3$ (an integer: the stabiliser of a line of $\Lambda^c$ acts freely on $R$) and $y_c(T)=a(W^c,T)$.
+
+\begin{lemma}\label{l:heis}
+\begin{enumerate}
+\item The numbers $a(O,\Lambda)$ for which $O$ or $\Lambda$ is not regular are: $a(A^d,L)=9$; $a(P,\Pi^c)=1$; $a(A^d,\Pi^c)=a(W^d,\Pi^c)=[d=c]$; $a(R,\Pi^c)=3[t(R)=c]$; $a(A^d,\Lambda^c)=[d=c]$; $a(R,\Lambda^c)=3k_c(R)$; $a(A^d,T)=[d=t(T)]$; $a(W^d,T)=y_d(T)$; all others are $0$ except
+\[a(W^c,\Lambda^c)=2,\qquad a(W^{d},\Lambda^c)=3e(c,d)\quad(d\ne c),\]
+where either $e=0$ and $a_0=2$ (type \emph{none}), or $a_0=5$ and $e(c,d)=[d=c+1]$ (type \emph{cycle}), after replacing $\sigma$ by $\sigma^{-1}$ if necessary.
+\item For regular point orbits $R,R'$ of types $t,t'$ (and $c\ne c'$):
+\begin{gather*}
+\textstyle\sum_{T\text{ of type }d}m(R,T)=9-[t=d]-k_d(R),\qquad \sum_Tm(R,T)^2=50-3|k(R)|^2,\\
+\textstyle\sum_Tm(R,T)\,y_c(T)=9-[t=c]-2k_c(R)-3\sum_{c'}e(c',c)k_{c'}(R),\\
+\textstyle\sum_Tm(R,T)\,m(R',T)=27-3[t=t']-3\,k(R)\cdot k(R')\quad(R\ne R'),\\
+\textstyle\sum_{R\text{ of type }t}k_c(R)=3-[t=c]-e(c,t),\qquad\sum_Rk_c(R)^2=10-3\sum_de(c,d),\\
+\textstyle\sum_Rk_c(R)k_{c'}(R)=3-2(e(c,c')+e(c',c)),
+\end{gather*}
+and dually for the line orbits (with $y$ in place of $k$ and $e$ transposed). (The general count for $\sum_Rk_c(R)k_{c'}(R)$ has a further term $9\sum_de(c,d)e(c',d)$; it is $0$ for both types, since $e=0$ for type none and $e(c,d)e(c',d)=[d=c+1=c'+1]=0$ for type cycle.)
+\item $\sigma$ maps regular $N$-orbits to regular $N$-orbits and raises types by $1$. Write $R_i^t=\sigma^tR_i^0$ and $T_j^d=\sigma^dT_j^0$, where $R_i^0\subset R_i$ and $T_j^0\subset T_j$ are the orbits of type $0$. Then
+\begin{gather*}m(R_i^t,T_j^d)=b_{ij}(d-t),\quad k_c(R_i^t)=\kappa_{c-t}(i),\quad y_c(T_j^d)=\eta_{c-d}(j),\\ \textstyle\sum_db_{ij}(d)=A_{ij},\quad\sum_c\kappa_c(i)=c_i,\quad \sum_c\eta_c(j)=w_j,\end{gather*}
+for non-negative integers $b_{ij}(d)$, $\kappa_c(i)$, $\eta_c(j)$ (indices $d,c$ mod $3$).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) The values not involving $W$ follow from Lemma~\ref{l:s81}: e.g.\ the $27$ points of $R$ lie on the $9$ lines of $\Pi^{t(R)}$, $3$ on each; a line of $\Lambda^c$ or $\Pi^c$ meets $L$ in a point fixed by its stabiliser. A line $f\in\Lambda^c$ contains the two points of $\Omega$ fixed by its stabiliser, which lie in $W^c$, and $\langle x\rangle$-orbits of length $3$, each inside one $W^d$ (conjugation by elements of $N$ preserves the class). The map $\sigma$ permutes the $W^c$ and the $\Lambda^c$ cyclically, so $a(W^{c+d},\Lambda^c)=2[d=0]+3m_d$ with $m_d$ independent of $c$. Apply~\eqref{e:oe} to $O=O'=W^c$ at a point $\omega$: the $27$ lines through $\omega$ carry $9+26=35$ incidences with $W^c$, i.e.\ $\sum_{\ell\ni\omega}(|\ell\cap W^c|-1)=8$. The $2+3m_0$ lines of $\Lambda^c$ through $\omega$ contribute $(2+3m_0)(1+3m_0)$, the $3m_d$ lines of $\Lambda^{c-d}$ ($d\ne0$) contain $3m_d$ points of $W^c$ each and contribute $3m_d(3m_d-1)$ in total, and the other lines contribute $\ge0$. Hence $m_0=0$ and at most one of $m_1,m_2$ is $1$, the other $0$; and $a_0=2+3(m_1+m_2)$. Replacing $\sigma$ by $\sigma^{-1}$ renumbers the classes $c\mapsto-c$, so we may assume $m_2=0$; put $e(c,d)=m_{d-c}$.
+(2) Each equation is~\eqref{e:oe} (or its dual) with the values of (1). We give two. For $p\in R$ and $O'=W^c$: the line $Pp\in\Pi^t$ contains one point of $\Omega$, in $W^t$; each of the $k_{c'}(R)$ lines of $\Lambda^{c'}$ through $p$ contains $a(W^c,\Lambda^{c'})$ points of $W^c$; and each of the $m(R,T)$ lines of $T$ through $p$ contains $y_c(T)$; the total is $9$. For a line $f\in\Lambda^c$ and the line orbit $\Pi^t$: the point $f\cap L\in A^c$ lies on one line of $\Pi^c$, the two points of $W^c$ on $f$ on lines of $\Pi^c$, the $3e(c,t)$ points of $W^t$ ($t\ne c$) on lines of $\Pi^t$, and the $3k_c(R)$ points of $f$ in $R$ on one line of $\Pi^{t(R)}$ each; the total is $|\Pi^t|=9$, giving the first equation of the last line. The others are similar: the second equation of the last line uses $O=O'=\Lambda^c$ dually ($9+26=35$ incidences), the third the pair $\Lambda^c,\Lambda^{c'}$; in the last one the points of a third class $W^d$ on both lines would contribute $9\sum_de(c,d)e(c',d)$, which is $0$ for both types.
+(3) $\sigma$ normalises $N$ and maps class $c$ to $c+1$, so it maps an $N$-orbit of type $t$ to one of type $t+1$; $\sigma^3\in N$ fixes every $N$-orbit. As $\sigma$ is a collineation, $m(\sigma R,\sigma T)=m(R,T)$, and so on. The sums hold because $T_j=T_j^0\cup T_j^1\cup T_j^2$ and $b(R_i,\Lambda)=\sum_cb(R,\Lambda^c)$ for $R\subset R_i$.
+\end{proof}
+
+\emph{Computation 2.} For each of the $3640$ candidates of Computation~1, the program \texttt{z3sym.py} enumerates all $(\kappa,\eta,b)$ satisfying Lemma~\ref{l:heis}(3) and the equations of Lemma~\ref{l:heis}(2) between orbits of type $0$ and between $R_i^0$ and $R_{i'}^s$ ($i\ne i'$, $s=0,1,2$), and the equations for $\kappa$ and $\eta$. These are necessary conditions, so the output contains the matrix $b$ of every plane with a group $S$. (Some equations, e.g.\ the column equations for $b$, are not imposed; this only enlarges the output.) We call the output for one candidate its list of \emph{$N$-matrices}.
+
+\subsection{Refinement to \texorpdfstring{$\Phi$}{Phi} and the unitary condition}
+
+\begin{lemma}\label{l:unitary}
+Let a finite group $X$ act on a projective plane of order $n$, let $\chi$ be a non-trivial linear character of $X$, and let $\mathcal R$ (resp.\ $\mathcal T$) be the set of regular point (resp.\ line) orbits. Choose $p_R\in R$ and $\ell_T\in T$ and put $\mathbf X(R,T)=\sum_{g\in X:\,p_R\in g\ell_T}\chi(g)$. If every non-regular line through a point of a regular orbit has a stabiliser $Y$ with $\chi|_Y\ne1$, then $\mathbf X\mathbf X^*=n\,I$, where $\mathbf X^*$ is the conjugate transpose.
+\end{lemma}
+\begin{proof}
+Writing $m=g\ell_T$ and $k=hg^{-1}$, $(\mathbf X\mathbf X^*)(R,R')=\sum_{k\in X}\chi(k)^{-1}\nu(p_R,k^{-1}p_{R'})$, where $\nu(p,q)$ is the number of regular lines through $p$ and $q$. If $R\ne R'$, the sum over all lines would be $\sum_k\chi(k)^{-1}=0$; a non-regular line $m$ through $p_R$ with stabiliser $Y$ contributes $\sum\chi(k)^{-1}$ over the $k$ with $k^{-1}p_{R'}\in m$, a union of cosets $xY$ ($X$ is free on $R'$ and $Y$ preserves $m\cap R'$), so $0$. If $R=R'$, the term $k=1$ is $n+1-\nu$ ($\nu$ the number of non-regular lines through $p_R$), the terms $k\ne1$ give $-1$ for all lines, and each non-regular line contributes $0-1$ (a union of cosets of $Y$ containing $Y$, without $k=1$); the total is $n+1-\nu-1+\nu=n$.
+\end{proof}
+
+Apply Lemma~\ref{l:unitary} to $X=N$ and a character $\chi$ of $N/\Phi\cong\mathbb Z_3$ with $\chi(g_0)=\omega=e^{2\pi i/3}$ for some $g_0\in N\setminus\Phi$. The non-regular lines through a regular point are the lines through $P$ and the lines of $\Lambda$ ($L$ contains no regular point); their stabilisers are Fano subgroups, which are not contained in $\Phi$ (Lemma~\ref{l:s81}(3)). Hence $\mathbf X\mathbf X^*=26I$ ($24\times24$). Writing $c_e(R,T)$ for the number of lines of $\Phi g_0^e\ell_T$ through $p_R$, $\mathbf X(R,T)=\sum_ec_e(R,T)\omega^e$ with $c_e\ge0$ and $\sum_ec_e(R,T)=m(R,T)$.
+
+\begin{lemma}\label{l:fourier}
+With $p_{R_i^t}=\sigma^tp_i$ and $\ell_{T_j^d}=\sigma^d\ell_j$, $\mathbf X(R_i^t,T_j^d)=x_{ij}(d-t)$ for some $x_{ij}(d)=\sum_{e}c_{ij}(d,e)\omega^e$, where $c_{ij}(d,e)\ge0$ are integers with $\sum_ec_{ij}(d,e)=b_{ij}(d)$. The matrix $\mathbf X$ is block-circulant, and $\mathbf X\mathbf X^*=26I$ is equivalent to
+\[U_sU_s^*=26I\quad(s=0,1,2),\qquad U_s=\Bigl(\textstyle\sum_dx_{ij}(d)\,\omega^{sd}\Bigr)_{i,j}\ (8\times8).\]
+\end{lemma}
+\begin{proof}
+$S/\Phi$ is abelian, so $\sigma^{-1}\Phi g_0^e\sigma=\Phi g_0^e$ and $c_e(\sigma p,\sigma\ell)=c_e(p,\ell)$. Replacing $p$ by $\varphi p$ with $\varphi\in\Phi$ does not change $c_e$ (as $\varphi^{-1}\Phi g_0^e=\Phi g_0^e$), and $\sigma^3\in\Phi$; so the value depends only on $d-t$ mod $3$. A block-circulant matrix over $\mathbb Z_3$ is diagonalised by the characters of $\mathbb Z_3$.
+\end{proof}
+
+So every plane with a group $S$ gives, for its $N$-matrix $b$, non-negative integers $c_{ij}(d,e)$ with $\sum_ec_{ij}(d,e)=b_{ij}(d)$ satisfying $U_sU_s^*=26I$ for $s=0,1,2$. We call such $c$ a \emph{$\Phi$-lift} of $b$.
+
+\emph{Equivalent $N$-matrices.} The moves $b'_{\pi i,\pi'j}(d)=b_{ij}(fd+c_j-r_i)$ ($\pi,\pi'\in S_8$, $f=\pm1$, $r,c\in\mathbb Z_3^8$) map $\Phi$-lifts to $\Phi$-lifts: they correspond to renumbering the $R_i$, $T_j$, replacing $p_i,\ell_j$ by $\sigma^{r_i}p_i$, $\sigma^{c_j}\ell_j$, and $\sigma$ by $\sigma^{-1}$, and act on $\mathbf X$ by permuting rows and columns. For type cycle, $f=-1$ does not keep the normalisation $e(c,d)=[d=c+1]$ of Lemma~\ref{l:heis}(1); this does not matter, because the conditions $U_sU_s^*=26I$ and $\sum_ec_{ij}(d,e)=b_{ij}(d)$ involve only $b$ and $c$, not $e$, so the existence of a $\Phi$-lift is the same for all $N$-matrices of one class and it suffices to test one representative. In the search we may also normalise (i) the phase of each column and of each row of the $U_s$ (multiplying $x_{\cdot j}$ by $\omega^k$; the target $26I$ is diagonal), and (ii) apply $x_{ij}(d)\mapsto\omega^dx_{ij}(d)$ (which maps $U_s$ to $U_{s+1}$ and preserves $b$) and complex conjugation.
+
+\emph{Computation 3.} For each candidate, \texttt{pipeline.py} calls \texttt{z3sym.py} to list all $N$-matrices (no cap), sorts them into classes under the moves above (by an exact search for a move), and runs the C program \texttt{k3x5} on one representative per class. \texttt{k3x5} searches for a $\Phi$-lift row by row: candidate rows of $(U_0,U_1,U_2)$ are generated by a meet-in-the-middle over the columns (keys: the three partial norms and the three inner products with the first row), followed by arc consistency between the remaining rows and depth-first search. Every lift found would be checked by rebuilding the $24\times24$ matrix $\mathbf X$.
+
+\emph{Result.} For all $3640$ candidates the search reports a contradiction: $239$ candidates have no $N$-matrix, and for the other $3401$ candidates the $103774$ $N$-matrices fall into $68104$ classes, none of which has a $\Phi$-lift ($a_0=2$: $65620$ $N$-matrices in $31492$ classes; $a_0=5$: $38154$ in $36612$). No node limit was reached. The run used $2$ to $11$ processes at low priority on one desktop computer shared with other computations; the elapsed times of the candidates add up to about $1450$ hours (CPU time was not recorded; it is smaller, since the processes often had only a fraction of a core). A candidate takes from $10$ seconds to a few hours on a free core, the candidates with $a_0=5$ being the slowest. After the run, \texttt{check\_k3\_logs.py} confirmed that each of the $68104$ classes has its own result line of \texttt{k3x5}, with the result `contradiction'. This proves Theorem~\ref{t:comp}(1).
+
+\subsection{Checks}\label{s:81check}
+\begin{itemize}
+\item \emph{Positive controls.} On $\mathrm{PG}(2,8)$ with a group of order $9$ playing the role of $N$, \texttt{k3x5} finds the true lift ($4/4$ choices of subgroups); $24$ perturbed targets give a contradiction. Lifts planted at random on real $N$-matrices of order $26$ are found ($4/4$), and planted unitary block matrices with target $26I$ (the path used in production) are found ($20/20$), their one-unit perturbations rejected.
+\item \emph{Independent $\Phi$-lift search.} \texttt{k3v.py}, written from Lemma~\ref{l:fourier} only (no row phases, no arc consistency, different splitting), agrees with \texttt{k3x5} on $240$ random small instances compared with brute force, and reproduces the contradiction on $4$ real $N$-matrices (types none and cycle), with exactly the same number of first-row candidates.
+\item \emph{$N$-matrices.} An independent enumerator gives the same numbers of $N$-matrices ($384$, $48$, $48$) for three candidates; every $N$-matrix found (sample of $335$) passes an independent check of all $31\times31$ orbit equations of $N$; the class sorting was checked independently on two candidates.
+\item \emph{Orbit matrices of $S$.} An independent enumerator (\texttt{enum.c}, written from the equations of Section~\ref{s:81} for general $n$, with a different canonical form: maximum over column permutations instead of row permutations) gives exactly the same $3640$ classes as Computation~1 ($3211$ with $a_0=2$, $429$ with $a_0=5$), compared as sets of canonical forms. Its positive control is $\mathrm{PG}(2,8)$ with a group of order $27$ fixing $(P,L)$: the real orbit matrix satisfies all equations and is the unique solution for $n=8$, as for \texttt{orbmat3.py}.
+\item \emph{Not re-checked independently}: the full run of Computation~3 (one program).
+\end{itemize}
+
+\section{Groups of order 75}\label{s:75}
+
+Let $H$ be a collineation group of order $75$. A Sylow $5$-subgroup $E$ of $H$ is normal (the number of Sylow $5$-subgroups divides $3$ and is $\equiv1\pmod5$). No element of order $3$ centralises an element of order $5$ with $k=2$ (Theorem~\ref{t:comm}(1),(4)). If $E=\langle g\rangle\cong\mathbb Z_{25}$, an element of order $3$ would centralise $g$ (as $3\nmid|\mathrm{Aut}\,\mathbb Z_{25}|=20$), hence $g^5$, which has $k=2$ (Theorem~\ref{t:five}(2)); so $E\cong\mathbb Z_5^2$ has all elements of order $5$ with $k=2$, fixing a common triangle $T$ and semi-regular outside $T$. So an element $\rho$ of order $3$ acts on $E$ without non-trivial fixed points, $H=E\rtimes\langle\rho\rangle$ is a Frobenius group, and $\alpha(e)=\rho e\rho^{-1}$ is a fixed-point-free automorphism of order $3$ of $E$. We write $E$ additively. The points off the sides of $T$ form $25$ regular $E$-orbits (\emph{general} points); the $25$ non-vertex points of a side form one regular orbit; dually there are $25$ orbits of general lines and $3$ \emph{pencils} (the non-side lines through a vertex).
+
+\begin{lemma}\label{l:types}
+$\rho$ fixes all vertices of $T$, and then it is a Fano element (type~B), or it permutes them cyclically; in the latter case all fixed points and lines of $\rho$ are general, and $\rho$ is an antiflag element (type~A1) or a Fano element whose subplane consists of general points and lines (type~A7). An $E$-orbit is mapped to itself by $\rho$ if and only if it contains exactly one fixed point of $\rho$; the action of $\rho$ on the $25$ general point orbits (and on the $25$ general line orbits) has $7$ fixed orbits and six $3$-cycles in type~A7.
+\end{lemma}
+\begin{proof}
+$\rho$ preserves $\mathrm{Fix}(E)=T$, and by Cigi\'c's list it is an antiflag element or a Fano element. If it fixes the three vertices, it is not an antiflag element. If it permutes the vertices cyclically, it permutes the sides and the pencils, so its fixed points and lines are general. In the Frobenius group $H$, a point stabiliser of order $3$ in an $H$-orbit of length $25$ is a complement and is its own normaliser, so such an orbit contains exactly one point fixed by $\rho$; $\rho$-invariant $E$-orbits are exactly these. In type A7, the $7$ fixed points are general and lie in $7$ distinct orbits, and $25=7+3\cdot6$.
+\end{proof}
+
+\subsection{The group ring condition}
+Let $\mathcal P$ be the $28$ regular point orbits (general and side) and $\mathcal L$ the $28$ regular line orbits (general and pencils), with representatives $p_u$, $\ell_v$. For $u\in\mathcal P$, $v\in\mathcal L$ let $K_{uv}=\{e\in E:e+p_u\in\ell_v\}$, regarded as an element of $\mathbb Z[E]$; write $K^{(-1)}=\sum_{e\in K}(-e)$ and $\uE=\sum_{e\in E}e$. Then $|K_{uv}|=a(u,v)$; the $25\times25$ matrix $\mathcal A$ of the $a(u,v)$ for general $u,v$ satisfies $\mathcal AJ=J\mathcal A=24J$ and $\mathcal A\mathcal A^{\mathsf T}=\mathcal A^{\mathsf T}\mathcal A=26I+22J$, and $a(u,v)=1$ if $u$ is general and $v$ a pencil.
+
+\begin{lemma}\label{l:gr}
+For general point orbits $u,u'$, $\sum_{v\in\mathcal L}K_{uv}K_{u'v}^{(-1)}=26\,\delta_{uu'}+\uE$. For general line orbits $f,f'$, $\sum_{u\in\mathcal P}K_{uf}K_{uf'}^{(-1)}=26\,\delta_{ff'}+\uE$.
+\end{lemma}
+\begin{proof}
+The coefficient of $e$ on the left of the first equation is the number of $(v,f,f')$ with $f\in K_{uv}$, $f'\in K_{u'v}$, $f-f'=e$, i.e.\ (translating by $-f'$) the number of regular lines through $e+p_u$ and $p_{u'}$. Every line through a general point is regular. So it is $1$ if $e+p_u\ne p_{u'}$ and $27$ if $e+p_u=p_{u'}$ ($u=u'$, $e=0$). For the second equation, the coefficient of $e$ is the number of $(u,x)$ with $x+p_u\in\ell_f\cap(e+\ell_{f'})$; two distinct lines meet in one point, a general line contains no vertex, and all $27$ points of a general line lie in regular orbits.
+\end{proof}
+
+\emph{$\rho$-equivariant representatives.} For a $\rho$-invariant orbit take the fixed point of $\rho$ (Lemma~\ref{l:types}); for a $3$-cycle of orbits take $p,\rho p,\rho^2p$; the same for lines. If $\rho$ acts on orbits by $u\mapsto Pu$, $v\mapsto Qv$, then $K_{Pu,Qv}=\alpha(K_{uv})$, since $e+p_u\in\ell_v\iff\alpha(e)+\rho p_u\in\rho\ell_v$. In particular $K_{uv}$ is $\alpha$-invariant when $u$ and $v$ are fixed. Let now $\rho$ be of type A7. For fixed rows $u,u'$, sorting the columns into the $7$ fixed general columns and $7$ column cycles $g$ (six of general lines and the cycle of pencils) and putting $\Tr(Y)=Y+\alpha(Y)+\alpha^2(Y)$, the first equation of Lemma~\ref{l:gr} becomes
+\begin{equation}\label{e:row}
+D(u,u'):=\sum_{v\text{ fixed}}K_{uv}K_{u'v}^{(-1)}+\sum_{g}\Tr\bigl(K_{ug}K_{u'g}^{(-1)}\bigr)=26\,\delta_{uu'}+\uE\qquad(u,u'\text{ fixed}),
+\end{equation}
+where $K_{ug}$ is the cell of $u$ at the representative column of $g$. Dually, with the $7$ fixed general rows and the $7$ row cycles (six of general points and the cycle of side orbits),
+\begin{equation}\label{e:col}
+\sum_{u\text{ fixed}}K_{uf}K_{uf'}^{(-1)}+\sum_{t}\Tr\bigl(K_{tf}K_{tf'}^{(-1)}\bigr)=26\,\delta_{ff'}+\uE\qquad(f,f'\text{ fixed}).
+\end{equation}
+The \emph{row side}~\eqref{e:row} involves the $7\times7$ fixed block $(K_{uv})_{u,v\text{ fixed}}$ and the $7\times7$ cells $K_{ug}$; the \emph{column side}~\eqref{e:col} the same fixed block and the cells $K_{tf}$. The sizes of all these cells are given by $\mathcal A$ (and are $1$ for the pencil and side cycles), and the fixed cells are $\alpha$-invariant. The \emph{joint problem} is: given these sizes, find subsets satisfying~\eqref{e:row} and~\eqref{e:col}. A plane gives a solution, so it suffices to show that the joint problem (or the row side alone) has no solution.
+
+\begin{lemma}\label{l:sym75}
+The solution set of~\eqref{e:row} (resp.\ of the joint problem) is invariant under:
+(i) for one column cycle $g$, $K_{ug}\mapsto\alpha^i(K_{ug})+t$ for all fixed $u$ simultaneously ($i\in\mathbb Z_3$, $t\in E$), and likewise for a row cycle on the column side;
+(ii) $K\mapsto\beta(K)$ for all cells, where $\beta\in\mathrm{Aut}(E)$ normalises $\langle\alpha\rangle$ ($48$ such $\beta$);
+(iii) permutations of fixed rows, fixed columns and cycles; and, for the joint problem, transposition with $K\mapsto-K$ (the dual plane).
+\end{lemma}
+\begin{proof}
+(i) $(\alpha^iK+t)(\alpha^iK'+t)^{(-1)}=\alpha^i(KK'^{(-1)})$ and $\Tr\circ\alpha^i=\Tr$; the cells $K_{ug}$ occur in no other equation. (ii) $\beta$ is a ring automorphism of $\mathbb Z[E]$ fixing $26$ and $\uE$, $\beta\alpha\beta^{-1}=\alpha^{\pm1}$ so $\beta\circ\Tr=\Tr\circ\beta$ and $\alpha$-invariance is preserved. In $\mathrm{GL}(2,5)$, identifying $E$ with $\mathbb F_{25}$ and $\alpha$ with multiplication by a primitive cube root of unity, the normaliser of $\langle\alpha\rangle$ is $\mathbb F_{25}^*\rtimes\mathrm{Gal}$, of order $48$. (iii) is clear; for transposition, $(-K)(-K')^{(-1)}=-(KK'^{(-1)})$ as a multiset of differences, and the targets are invariant under $e\mapsto-e$.
+\end{proof}
+
+\subsection{Computation}
+\emph{The matrices $\mathcal A$.} $\mathcal A$ is invariant under the permutations $P,Q$ (each with $7$ fixed points and six $3$-cycles), and its fixed $7\times7$ block is congruent mod $3$ to an incidence matrix of the Fano plane ($\rho$ acts on $O_u\cap\ell_v$ with a fixed point only if the fixed point of $O_u$ lies on $\ell_v$). Two independently written programs (\texttt{frame3.py}/\texttt{blk3.c} and \texttt{enum7.c}) enumerate all such $\mathcal A$: $1416$ classes under independent row and column permutations, $714$ up to transposition, and the two lists of canonical forms are identical. (For $n=8$ and $n=20$ there is $1$ class, for $n=14$ none, in both programs.) For every $\mathcal A$, the automorphisms of order $3$ with $7$ fixed rows and columns are exactly two, inverse to each other, and give the same joint problem; the $1416$ joint problems fall into $86$ classes under Lemma~\ref{l:sym75}(iii).
+
+\emph{Normalisations in \texttt{frame3.py}/\texttt{blk3.c}.} Number the rows so that $P$ has the fixed points $0,\dots,6$ and the $3$-cycles $(7{+}3t,8{+}3t,9{+}3t)$ ($t=0,\dots,5$), and the columns likewise for $Q$. A pair of row and column permutations that commute with $P$ and $Q$ (permuting the fixed points, permuting the $3$-cycles as wholes, and rotating inside a $3$-cycle) maps a matrix $\mathcal A$ with the required properties to another one with the same $P,Q$; we call it a $\rho$-compatible relabelling. By $P,Q$-invariance, $\mathcal A$ is determined by its fixed block $F$, the constant values $c,d$ of the fixed-row/orbit and orbit/fixed-column entries, and circulant $3\times3$ blocks $X_{ts}$ with row sums $x_{ts}$; the \emph{frame} $(F,c,d,x)$ satisfies the equations obtained by summing the conditions on $\mathcal A$ over orbits. The programs use three normalisations. (i) \emph{Frames are doubly lexical}: rows non-increasing within the fixed rows and within the orbit rows, columns likewise. Every frame can be brought to this form by permuting fixed points and $3$-cycles: the arrangement that is lexicographically largest when read row by row has this property, since swapping two rows (or two columns) of the same kind that violate it would make the reading larger. (ii) \emph{Only one frame per class} under all permutations of fixed points and of $3$-cycles is lifted: if two frames differ by such permutations, applying the same permutations to the rows and columns of $\mathcal A$ maps the lifts of one bijectively onto the lifts of the other. (iii) \emph{Rotations inside $3$-cycles} (\texttt{blk3.c}): rotating the column cycle $s$ changes every block $X_{ts}$ by a cyclic shift and does not change the frame, so we may take $X_{0s}$ minimal among its three rotations; then rotating the row cycle $t\ge1$ (which does not change $X_{0s}$) makes $X_{t0}$ minimal. Each of (i)--(iii) is a $\rho$-compatible relabelling, so every $\mathcal A$ has an image that the search meets. Finally the solutions are identified under all independent row and column permutations (a canonical form of the bipartite graph); this is enough because the joint problems are built from each representative together with all of its automorphisms of order $3$ with $7$ fixed rows and columns, and a pair of permutations $(\pi,\pi')$ maps such an automorphism to a conjugate one and the joint problem to a relabelled one. As a consistency check, the resulting list is closed under transposition, although transposition is not used in the enumeration.
+
+\emph{Search~1 (\texttt{zj}).} A depth-first search over the cells with forward checking: each pair $(u,u')$ keeps, for each of the $9$ classes of $E$ modulo $\alpha$ (the target is $\alpha$-invariant), the number of differences placed so far, and a choice is allowed only if no count exceeds the target. Symmetries (i)--(ii) are broken by keeping, at each branching node, one choice per orbit of the stabiliser of the current partial assignment. For the joint problem the fixed block is placed first; once it is complete, the row side and the column side are independent, and the node is closed as soon as one of them has no solution. Results: the $45$ row-side problems listed in \texttt{verify45b.log} and $36$ further problems (row side or joint, \texttt{plan2.json}) cover all $714$ transpose classes, and all $81$ report a contradiction ($1.3\times10^9$ nodes, about $1.5$ CPU hours).
+
+\emph{Search~2 (CP-SAT).} An independent model (\texttt{vjoint.py}) of the joint problem with OR-Tools CP-SAT~\cite{ORT}: $0/1$ variables per element (per $\alpha$-orbit for the fixed cells), product literals, and the linear equations of~\eqref{e:row} and~\eqref{e:col} for every pair and every $e\in E$; symmetry (i) is broken by translation and rotation normal forms. Each of the $86$ classes is split into cubes by fixing the largest cells of the fixed block (one representative per orbit of the $48$ maps of (ii)), and each cube is solved (or split further). Result: all $86$ classes are infeasible (no undecided cube, no solution), in about $45$ CPU hours (from $2$ minutes to $17$ hours per class).
+
+\emph{Checks.} On $\mathrm{PG}(2,8)$ with $E=\mathbb Z_7$ and $\rho$ of type A7, both searches find exactly the images of the true solution, and $20$ perturbed targets give a contradiction. On $n=26$, solutions planted at random (with targets $D$ computed from them) are found by both searches in all cases tried ($11/11$ row side and $12/12$ joint for \texttt{zj}; $14/14$ and $10/10$ for CP-SAT, with perturbed targets rejected). In \texttt{zj} we found and fixed one error by such a control (the splitting into pieces for parallel runs depended on the search order); the only affected run was repeated, with the same total node count. The symmetry breaking of \texttt{zj} was also tested with targets having non-trivial symmetry under (ii) ($31$ cases, no orbit lost).
+
+\begin{remark}
+An earlier program (\texttt{zy}, which first settled $494$ of the $714$ classes) broke symmetry (ii) in a way that is not sound in general (it may prune when a translation-normalised cell of the same cycle has not been placed yet). An instrumented rerun showed that this situation never occurred in its runs, but we do not rely on \texttt{zy}: all $714$ classes are settled by Searches~1 and~2.
+\end{remark}
+
+\emph{Proof of Theorem~\ref{t:comp}(2) and of the last statement.} By the discussion above, $H\cong\mathbb Z_5^2\rtimes\mathbb Z_3$ and $\rho$ is of type B, A1 or A7; type A7 gives a solution of the joint problem for one of the $1416$ matrices $\mathcal A$, and there is none. For the last statement: by Theorem~\ref{t:order}, a $3$-group $G$ has order at most $81$, and order $81$ is excluded by part~(1); the other groups have Sylow $3$-subgroups of order at most $3$. \qed
+
 \section*{Files}
+\sloppy
 \texttt{code/arith\_check.py} re-computes the small arithmetic used in Theorems~\ref{t:five}, \ref{t:three} and in the proof of Theorem~\ref{t:order} (orbit counts and Burnside's lemma); its output is \texttt{code/expected/arith\_check.log}.
+
+\texttt{code/s81/} contains the programs of Section~\ref{s:81}: \texttt{orbmat3.py} (Computation~1, output \texttt{orbmat\_n26.txt}), \texttt{z3sym.py} (Computation~2), \texttt{pipeline.py} and \texttt{k3x5.c} (Computation~3), the independent checkers \texttt{enum.c} (Computation~1), \texttt{k3v.py} and \texttt{verify.py}, and the log of the full run (\texttt{expected/}).
+
+\texttt{code/g75/} contains the programs of Section~\ref{s:75}: the two enumerations of the matrices $\mathcal A$, the search \texttt{zj.c} with its inputs and logs, and the CP-SAT model \texttt{vjoint.py} with the cube driver and the per-class results. \texttt{code/README.md} lists the commands, the expected outputs and the running times, including a sample that can be re-run in about an hour.
 
 \begin{thebibliography}{9}
 \bibitem{BR} R.~H.~Bruck and H.~J.~Ryser, The nonexistence of certain finite projective planes, \emph{Canad. J. Math.} 1 (1949), 88--93.
@@ -145,6 +327,7 @@ We do not know whether the cases $|S|=81$ (where $S$ fixes an antiflag $(P,L)$ a
 \bibitem{K1} Y.~Kobayashi, Collineations of prime order $n-m$ fixing a subplane of order $m$ in projective planes of order $(m+2)^2+1$, 2026, \url{https://github.com/yudaikobayashi/projective-planes-subplane-fixing-collineations}.
 \bibitem{K2} Y.~Kobayashi, Collineations of order $p$ of projective planes of order $2p$, 2026, \url{https://github.com/yudaikobayashi/projective-planes-order-2p-collineations}.
 \bibitem{Mann} H.~B.~Mann, On orthogonal Latin squares, \emph{Bull. Amer. Math. Soc.} 50 (1944), 249--257.
+\bibitem{ORT} L.~Perron and V.~Furnon, OR-Tools, Google, \url{https://developers.google.com/optimization/}.
 \bibitem{Sue} C.~Suetake, Projective planes and Hadamard designs, \emph{RIMS K\^oky\^uroku} 1109 (1999), 90--100; \emph{J. Combin. Theory Ser. A} 93 (2001), 93--111.
 \end{thebibliography}
 

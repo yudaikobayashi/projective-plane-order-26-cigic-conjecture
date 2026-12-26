@@ -1,0 +1,29 @@
+priority 0x40
+fixed rows 7 row cycles 1 fixed cols 7 col cycles 1
+F [[3, 0, 1, 0, 1, 0, 1], [0, 0, 0, 1, 3, 1, 1], [1, 0, 1, 1, 0, 3, 0], [0, 1, 1, 0, 0, 1, 3], [1, 3, 0, 0, 1, 1, 0], [0, 1, 3, 1, 1, 0, 0], [1, 1, 0, 3, 0, 0, 1]]
+RC [[1], [1], [1], [1], [1], [1], [1]]
+CR [[1], [1], [1], [1], [1], [1], [1]]
+real K satisfies row+col conditions: True
+enumerate (translation anchors only): OPTIMAL solutions 18 0.05s
+images of real K (units x per-group alpha^i,t): 18 all satisfy: True  solutions == images: True
+fake c 4 6 INFEASIBLE 0.03s
+fake r 1 4 INFEASIBLE 0.03s
+fake r 2 3 INFEASIBLE 0.03s
+fake r 3 4 INFEASIBLE 0.02s
+fake r 4 6 INFEASIBLE 0.03s
+fake r 1 6 INFEASIBLE 0.03s
+fake c 3 4 INFEASIBLE 0.03s
+fake c 0 3 INFEASIBLE 0.03s
+fake c 3 4 INFEASIBLE 0.03s
+fake c 1 6 INFEASIBLE 0.03s
+fake r 0 4 INFEASIBLE 0.02s
+fake c 0 3 INFEASIBLE 0.03s
+fake r 0 1 INFEASIBLE 0.03s
+fake c 0 3 INFEASIBLE 0.02s
+fake c 0 2 INFEASIBLE 0.03s
+fake c 0 6 INFEASIBLE 0.03s
+fake r 0 6 INFEASIBLE 0.02s
+fake r 4 5 INFEASIBLE 0.02s
+fake r 1 5 INFEASIBLE 0.03s
+fake r 3 6 INFEASIBLE 0.03s
+alpha-invariant fakes 20 infeasible 20

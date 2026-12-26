@@ -1,0 +1,43 @@
+priority class = 0x40
+  plant1_sub97_s0 | sym: found 1 nodes 161 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 8159 time 0.04 sols 2187 verified True classes 1 same set True
+  plant1_sub97_s1 | sym: found 1 nodes 115 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 6847 time 0.03 sols 2187 verified True classes 1 same set True
+  plant1_sub97_s2 | sym: found 1 nodes 1606 time 0.01 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 18868 time 0.06 sols 2187 verified True classes 1 same set True
+  plant1_sub97_s3 | sym: found 1 nodes 10705 time 0.04 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 7900 time 0.04 sols 2187 verified True classes 1 same set True
+  plant1_sub97_s4 | sym: found 1 nodes 4701 time 0.01 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 56513 time 0.15 sols 2187 verified True classes 1 same set True
+PLANT1 sub 97 seeds 0 5 all ok 5 of 5
+priority class = 0x40
+  plant1_sub97_s5 | sym: found 1 nodes 3784 time 0.01 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 26668 time 0.08 sols 2187 verified True classes 1 same set True
+  plant1_sub97_s6 | sym: found 1 nodes 163 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 8775 time 0.04 sols 2187 verified True classes 1 same set True
+  plant1_sub97_s7 | sym: found 1 nodes 76 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 11305 time 0.04 sols 2187 verified True classes 1 same set True
+PLANT1 sub 97 seeds 5 8 all ok 3 of 3
+priority class = 0x40
+  plant1_sub0_s0 | sym: found 1 nodes 227 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 19014 time 0.04 sols 2187 verified True classes 1 same set True
+  plant1_sub0_s1 | sym: found 1 nodes 137 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 22080 time 0.05 sols 2187 verified True classes 1 same set True
+  plant1_sub0_s2 | sym: found 1 nodes 148 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True | nosym: found 2187 nodes 16986 time 0.04 sols 2187 verified True classes 1 same set True
+PLANT1 sub 0 seeds 0 3 all ok 3 of 3
+priority class = 0x40
+  plantj_A410_s0 | sym: found 1 nodes 208 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+  plantj_A410_s1 | sym: found 1 nodes 109 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+  plantj_A410_s2 | sym: found 1 nodes 480 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+  plantj_A410_s3 | sym: found 2 nodes 214 time 0.00 | Tsym 3 | sols 2 verified True classes 2 nodup True | real found True
+  plantj_A410_s4 | sym: found 1 nodes 166 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+PLANTJ A 410 seeds 0 5 all ok 5 of 5
+priority class = 0x40
+  plantj_A171_s0 | sym: found 1 nodes 2144 time 0.01 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+  plantj_A171_s1 | sym: found 1 nodes 1415 time 0.01 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+  plantj_A171_s2 | sym: found 1 nodes 433 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+  plantj_A171_s3 | sym: found 1 nodes 5845 time 0.03 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+PLANTJ A 171 seeds 0 4 all ok 4 of 4
+priority class = 0x40
+  plantj_A123_s0 | sym: found 1 nodes 442 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+  plantj_A123_s1 | sym: found 1 nodes 297 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+  plantj_A123_s2 | sym: found 1 nodes 151 time 0.00 | Tsym 3 | sols 1 verified True classes 1 nodup True | real found True
+PLANTJ A 123 seeds 0 3 all ok 3 of 3
+priority class = 0x40
+DECOMP A410 seeds 0..4: runs 40 agree with no-decomposition 40 (undecided in either: 0) found 8 (verified 8) contradiction 32
+priority class = 0x40
+DECOMP A410 seeds 4..8: runs 40 agree with no-decomposition 40 (undecided in either: 0) found 8 (verified 8) contradiction 32
+priority class = 0x40
+DECOMP A123 seeds 0..6: runs 60 agree with no-decomposition 60 (undecided in either: 0) found 12 (verified 12) contradiction 48
+priority class = 0x40
+DECOMP A290 seeds 0..6: runs 60 agree with no-decomposition 60 (undecided in either: 0) found 12 (verified 12) contradiction 48

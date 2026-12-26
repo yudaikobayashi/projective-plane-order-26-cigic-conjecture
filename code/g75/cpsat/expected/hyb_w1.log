@@ -1,0 +1,4 @@
+priority 0x40
+RESULT cls72 INFEASIBLE blocks 30/480 blocknodes 120041 wing_models 30 row_ok 0 col_ok 0 unknown 0 cpsat 138.0s total 186.6s rem=19 ntc=19
+RESULT cls54 INFEASIBLE blocks 30/480 blocknodes 120041 wing_models 30 row_ok 0 col_ok 0 unknown 0 cpsat 140.3s total 189.0s rem=19 ntc=19
+RESULT cls71 INFEASIBLE blocks 30/480 blocknodes 120041 wing_models 30 row_ok 0 col_ok 0 unknown 0 cpsat 141.5s total 190.4s rem=10 ntc=10

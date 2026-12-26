@@ -1,0 +1,17 @@
+priority 0x40
+  helper top 0 done, models 1, 29s
+  helper top 10 done, models 11, 277s
+  helper top 20 done, models 53, 1283s
+  helper top 30 done, models 127, 2986s
+  helper top 40 done, models 169, 3868s
+  helper top 50 done, models 179, 4297s
+  helper top 60 done, models 221, 5393s
+  helper top 70 done, models 295, 7098s
+  helper top 80 done, models 305, 7445s
+  helper top 90 done, models 379, 8790s
+  helper top 100 done, models 485, 10873s
+  helper top 110 done, models 559, 12318s
+  helper top 120 done, models 601, 13431s
+  helper top 130 done, models 675, 15017s
+met main worker at top cube 140
+helper exit models 716 16031s

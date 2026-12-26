@@ -1,0 +1,1 @@
+RESULT cls14 INFEASIBLE cubes 52/768 models 52 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 132.2s total 331.9s rem=0 ntc=12

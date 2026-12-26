@@ -1,0 +1,1 @@
+RESULT cls77 INFEASIBLE cubes 52/768 models 52 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 144.6s total 344.8s rem=0 ntc=3

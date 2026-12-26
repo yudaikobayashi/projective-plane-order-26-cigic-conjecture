@@ -1,0 +1,26 @@
+priority 0x40
+cls33 big cells 9 d0 4 cubes 36/512
+  progress cls33 solved 20 stack 64 split 2 538s
+  progress cls33 solved 40 stack 44 split 2 857s
+  progress cls33 solved 60 stack 56 split 3 1170s
+  progress cls33 solved 80 stack 68 split 4 1509s
+  progress cls33 solved 100 stack 48 split 4 1820s
+  progress cls33 solved 120 stack 76 split 6 2247s
+  progress cls33 solved 140 stack 56 split 6 2562s
+  progress cls33 solved 160 stack 68 split 7 2890s
+  progress cls33 solved 180 stack 48 split 7 3158s
+  progress cls33 solved 200 stack 60 split 8 3471s
+  progress cls33 solved 220 stack 72 split 9 3808s
+  progress cls33 solved 240 stack 52 split 9 4056s
+  progress cls33 solved 260 stack 80 split 11 4466s
+  progress cls33 solved 280 stack 60 split 11 4733s
+  progress cls33 solved 300 stack 72 split 12 5080s
+  progress cls33 solved 320 stack 52 split 12 5349s
+  progress cls33 solved 340 stack 64 split 13 5668s
+  progress cls33 solved 360 stack 44 split 13 5931s
+  progress cls33 solved 380 stack 56 split 14 6198s
+  progress cls33 solved 400 stack 68 split 15 6534s
+  progress cls33 solved 420 stack 48 split 15 6747s
+  progress cls33 solved 440 stack 60 split 16 7040s
+  progress cls33 solved 460 stack 72 split 17 7332s
+STOPPED by hand 06:08 (time budget); cls33 not finished

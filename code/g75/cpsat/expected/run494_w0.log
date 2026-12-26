@@ -1,0 +1,70 @@
+priority 0x40
+cls0 big cells 16 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls0 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 75.0s total 141.8s rem=0 ntc=12
+cls6 big cells 16 d0 4 TL 60 cubes 52/768 (resume: 0 infeasible, 0 split)
+  progress cls6 solved 20 skipped 0 stack 32 split 0 130s
+  progress cls6 solved 40 skipped 0 stack 12 split 0 246s
+RESULT cls6 INFEASIBLE cubes 52/768 models 52 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 137.4s total 339.9s rem=0 ntc=19
+cls12 big cells 16 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls12 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 54.7s total 116.1s rem=0 ntc=21
+cls14 big cells 16 d0 4 TL 60 cubes 52/768 (resume: 0 infeasible, 0 split)
+  progress cls14 solved 20 skipped 0 stack 32 split 0 126s
+  progress cls14 solved 40 skipped 0 stack 12 split 0 241s
+RESULT cls14 INFEASIBLE cubes 52/768 models 52 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 132.2s total 331.9s rem=0 ntc=12
+cls16 big cells 16 d0 4 TL 60 cubes 52/768 (resume: 0 infeasible, 0 split)
+  progress cls16 solved 20 skipped 0 stack 32 split 0 104s
+  progress cls16 solved 40 skipped 0 stack 12 split 0 205s
+RESULT cls16 INFEASIBLE cubes 52/768 models 52 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 73.4s total 274.3s rem=0 ntc=15
+cls59 big cells 16 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls59 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 87.0s total 154.5s rem=0 ntc=9
+cls29 big cells 15 d0 4 TL 60 cubes 52/768 (resume: 0 infeasible, 0 split)
+  progress cls29 solved 20 skipped 0 stack 32 split 0 138s
+  progress cls29 solved 40 skipped 0 stack 12 split 0 266s
+RESULT cls29 INFEASIBLE cubes 52/768 models 52 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 164.9s total 375.3s rem=0 ntc=7
+cls47 big cells 15 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls47 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 87.3s total 151.1s rem=0 ntc=16
+cls48 big cells 15 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls48 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 88.3s total 151.3s rem=0 ntc=14
+cls60 big cells 15 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls60 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 121.7s total 185.9s rem=0 ntc=16
+cls83 big cells 15 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls83 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 265.7s total 332.1s rem=0 ntc=7
+cls5 big cells 14 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls5 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 106.8s total 174.2s rem=0 ntc=8
+cls9 big cells 14 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+  progress cls9 solved 20 skipped 0 stack 20 split 1 183s
+  progress cls9 solved 40 skipped 0 stack 24 split 2 402s
+  progress cls9 solved 60 skipped 0 stack 4 split 2 536s
+  progress cls9 solved 80 skipped 0 stack 8 split 3 762s
+RESULT cls9 INFEASIBLE cubes 16/256 models 88 (this run) skipped 0 splits 3 undecided_full_depth 0 cpsat 439.4s total 814.4s rem=0 ntc=3
+cls19 big cells 14 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls19 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 123.5s total 191.6s rem=0 ntc=5
+cls20 big cells 14 d0 4 TL 60 cubes 52/768 (resume: 0 infeasible, 0 split)
+  progress cls20 solved 20 skipped 0 stack 32 split 0 123s
+  progress cls20 solved 40 skipped 0 stack 12 split 0 235s
+RESULT cls20 INFEASIBLE cubes 52/768 models 52 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 105.2s total 315.1s rem=0 ntc=10
+cls22 big cells 14 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls22 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 118.8s total 186.8s rem=0 ntc=2
+cls34 big cells 14 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+  progress cls34 solved 20 skipped 0 stack 20 split 1 240s
+  progress cls34 solved 40 skipped 0 stack 24 split 2 452s
+  progress cls34 solved 60 skipped 0 stack 4 split 2 610s
+RESULT cls34 INFEASIBLE cubes 16/256 models 64 (this run) skipped 0 splits 2 undecided_full_depth 0 cpsat 358.1s total 629.7s rem=0 ntc=5
+cls28 big cells 13 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls28 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 118.8s total 183.5s rem=0 ntc=18
+cls52 big cells 13 d0 4 TL 60 cubes 36/512 (resume: 0 infeasible, 0 split)
+  progress cls52 solved 20 skipped 0 stack 16 split 0 201s
+RESULT cls52 INFEASIBLE cubes 36/512 models 36 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 240.8s total 380.9s rem=0 ntc=7
+cls77 big cells 13 d0 4 TL 60 cubes 52/768 (resume: 0 infeasible, 0 split)
+  progress cls77 solved 20 skipped 0 stack 32 split 0 128s
+  progress cls77 solved 40 skipped 0 stack 12 split 0 267s
+RESULT cls77 INFEASIBLE cubes 52/768 models 52 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 144.6s total 344.8s rem=0 ntc=3
+cls40 big cells 12 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls40 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 176.2s total 238.4s rem=0 ntc=20
+cls61 big cells 12 d0 4 TL 60 cubes 24/384 (resume: 0 infeasible, 0 split)
+  progress cls61 solved 20 skipped 0 stack 20 split 1 244s
+  progress cls61 solved 40 skipped 0 stack 0 split 1 472s
+RESULT cls61 INFEASIBLE cubes 24/384 models 40 (this run) skipped 0 splits 1 undecided_full_depth 0 cpsat 309.7s total 472.0s rem=0 ntc=2
+cls85 big cells 12 d0 4 TL 60 cubes 16/256 (resume: 0 infeasible, 0 split)
+RESULT cls85 INFEASIBLE cubes 16/256 models 16 (this run) skipped 0 splits 0 undecided_full_depth 0 cpsat 126.8s total 190.5s rem=0 ntc=7
+worker w0 exit

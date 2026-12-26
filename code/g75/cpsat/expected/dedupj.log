@@ -1,0 +1,4 @@
+priority 0x40
+checks: both rho give same instance; A^T instance = transpose of A instance: OK
+joint classes over all 1416 A: 86  transpose classes covered: 714
+remaining(220) transpose classes: 220  joint classes touching them: 38  mixed classes: 0

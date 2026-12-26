@@ -1,0 +1,32 @@
+PIECE single:sub1:0:0:4 0 1 contradiction nodes 63909 time 0.53 priority 0x40 12-16 01:00
+TASKDONE single:sub1:0:0:4 contradiction pieces 1
+PIECE single:sub6:0:0:4 0 1 contradiction nodes 55384 time 0.50 priority 0x40 12-16 01:00
+TASKDONE single:sub6:0:0:4 contradiction pieces 1
+PIECE joint:A463_r0:0:0:4 0 1 contradiction nodes 81625 time 0.85 priority 0x40 12-16 01:00
+TASKDONE joint:A463_r0:0:0:4 contradiction pieces 1
+PIECE joint:A156_r0:0:8:0 0 1 contradiction nodes 1336804 time 6.62 priority 0x40 12-16 01:00
+TASKDONE joint:A156_r0:0:8:0 contradiction pieces 1
+PIECE single:sub102:0:0:1 0 1 contradiction nodes 2895905 time 10.41 priority 0x40 12-16 01:00
+TASKDONE single:sub102:0:0:1 contradiction pieces 1
+PIECE joint:A68_r0:0:0:8 0 1 contradiction nodes 2863816 time 16.46 priority 0x40 12-16 01:00
+TASKDONE joint:A68_r0:0:0:8 contradiction pieces 1
+PIECE single:sub47:0:8:0 0 1 contradiction nodes 3612136 time 18.02 priority 0x40 12-16 01:01
+TASKDONE single:sub47:0:8:0 contradiction pieces 1
+PIECE single:sub109:0:0:4 0 1 contradiction nodes 10696003 time 25.84 priority 0x40 12-16 01:01
+TASKDONE single:sub109:0:0:4 contradiction pieces 1
+PIECE single:sub132:0:11:0 0 1 contradiction nodes 4456998 time 24.03 priority 0x40 12-16 01:02
+TASKDONE single:sub132:0:11:0 contradiction pieces 1
+PIECE joint:A360_r0:0:0:0 0 1 contradiction nodes 9984058 time 35.33 priority 0x40 12-16 01:02
+TASKDONE joint:A360_r0:0:0:0 contradiction pieces 1
+PIECE single:sub88:0:0:6 0 1 contradiction nodes 6692241 time 24.78 priority 0x40 12-16 01:03
+TASKDONE single:sub88:0:0:6 contradiction pieces 1
+PIECE joint:A380_r0:0:5:0 0 1 contradiction nodes 9277464 time 47.22 priority 0x40 12-16 01:03
+TASKDONE joint:A380_r0:0:5:0 contradiction pieces 1
+PIECE single:sub131:0:12:0 0 1 contradiction nodes 13777507 time 62.54 priority 0x40 12-16 01:04
+TASKDONE single:sub131:0:12:0 contradiction pieces 1
+PIECE single:sub128:0:3:0 0 1 contradiction nodes 18008055 time 45.34 priority 0x40 12-16 01:05
+TASKDONE single:sub128:0:3:0 contradiction pieces 1
+PIECE joint:A514_r0:0:12:0 0 1 contradiction nodes 26706789 time 113.10 priority 0x40 12-16 01:07
+TASKDONE joint:A514_r0:0:12:0 contradiction pieces 1
+PIECE joint:A392_r0:1:0:8 0 1 contradiction nodes 28558913 time 93.17 priority 0x40 12-16 01:09
+TASKDONE joint:A392_r0:1:0:8 contradiction pieces 1

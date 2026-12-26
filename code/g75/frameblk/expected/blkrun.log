@@ -1,0 +1,384 @@
+=== part 0/1 N=25 f=7 r=6 frames 191  [priority class = 0x40] 2026-12-17 10:09
+frame 0: blk3 ok 0.1s
+frame 0: 12 solutions (check OK), total 12, representatives 4, check failures 0
+frame 1: blk3 ok 0.1s
+frame 1: 70 solutions (check OK), total 82, representatives 19, check failures 0
+frame 2: blk3 ok 0.1s
+frame 2: 66 solutions (check OK), total 148, representatives 26, check failures 0
+frame 3: blk3 ok 0.1s
+frame 3: 30 solutions (check OK), total 178, representatives 41, check failures 0
+frame 4: blk3 ok 0.1s
+frame 4: 16 solutions (check OK), total 194, representatives 47, check failures 0
+frame 5: blk3 ok 0.1s
+frame 5: 12 solutions (check OK), total 206, representatives 51, check failures 0
+frame 6: blk3 ok 0.1s
+frame 6: 0 solutions (check OK), total 206, representatives 51, check failures 0
+frame 7: blk3 ok 0.0s
+frame 7: 18 solutions (check OK), total 224, representatives 58, check failures 0
+frame 8: blk3 ok 0.1s
+frame 8: 36 solutions (check OK), total 260, representatives 62, check failures 0
+frame 9: blk3 ok 0.0s
+frame 9: 48 solutions (check OK), total 308, representatives 82, check failures 0
+frame 10: blk3 ok 0.1s
+frame 10: 24 solutions (check OK), total 332, representatives 84, check failures 0
+frame 11: blk3 ok 0.1s
+frame 11: 24 solutions (check OK), total 356, representatives 86, check failures 0
+frame 12: blk3 ok 0.1s
+frame 12: 12 solutions (check OK), total 368, representatives 92, check failures 0
+frame 13: blk3 ok 0.1s
+frame 13: 32 solutions (check OK), total 400, representatives 104, check failures 0
+frame 14: blk3 ok 0.1s
+frame 14: 8 solutions (check OK), total 408, representatives 106, check failures 0
+frame 15: blk3 ok 0.1s
+frame 15: 30 solutions (check OK), total 438, representatives 115, check failures 0
+frame 16: blk3 ok 0.0s
+frame 16: 14 solutions (check OK), total 452, representatives 122, check failures 0
+frame 17: blk3 ok 0.1s
+frame 17: 32 solutions (check OK), total 484, representatives 132, check failures 0
+frame 18: blk3 ok 0.1s
+frame 18: 18 solutions (check OK), total 502, representatives 139, check failures 0
+frame 19: blk3 ok 0.1s
+frame 19: 8 solutions (check OK), total 510, representatives 141, check failures 0
+frame 20: blk3 ok 0.1s
+frame 20: 28 solutions (check OK), total 538, representatives 149, check failures 0
+frame 21: blk3 ok 0.1s
+frame 21: 18 solutions (check OK), total 556, representatives 156, check failures 0
+frame 22: blk3 ok 0.1s
+frame 22: 64 solutions (check OK), total 620, representatives 176, check failures 0
+frame 23: blk3 ok 0.3s
+frame 23: 16 solutions (check OK), total 636, representatives 180, check failures 0
+frame 24: blk3 ok 0.2s
+frame 24: 140 solutions (check OK), total 776, representatives 201, check failures 0
+frame 25: blk3 ok 0.1s
+frame 25: 67 solutions (check OK), total 843, representatives 213, check failures 0
+frame 26: blk3 ok 0.1s
+frame 26: 52 solutions (check OK), total 895, representatives 231, check failures 0
+frame 27: blk3 ok 0.1s
+frame 27: 10 solutions (check OK), total 905, representatives 234, check failures 0
+frame 28: blk3 ok 0.0s
+frame 28: 8 solutions (check OK), total 913, representatives 238, check failures 0
+frame 29: blk3 ok 0.1s
+frame 29: 28 solutions (check OK), total 941, representatives 248, check failures 0
+frame 30: blk3 ok 0.0s
+frame 30: 14 solutions (check OK), total 955, representatives 253, check failures 0
+frame 31: blk3 ok 0.1s
+frame 31: 6 solutions (check OK), total 961, representatives 256, check failures 0
+frame 32: blk3 ok 0.1s
+frame 32: 4 solutions (check OK), total 965, representatives 258, check failures 0
+frame 33: blk3 ok 0.1s
+frame 33: 12 solutions (check OK), total 977, representatives 260, check failures 0
+frame 34: blk3 ok 0.1s
+frame 34: 8 solutions (check OK), total 985, representatives 264, check failures 0
+frame 35: blk3 ok 0.1s
+frame 35: 8 solutions (check OK), total 993, representatives 266, check failures 0
+frame 36: blk3 ok 0.0s
+frame 36: 0 solutions (check OK), total 993, representatives 266, check failures 0
+frame 37: blk3 ok 0.1s
+frame 37: 12 solutions (check OK), total 1005, representatives 268, check failures 0
+frame 38: blk3 ok 0.0s
+frame 38: 12 solutions (check OK), total 1017, representatives 272, check failures 0
+frame 39: blk3 ok 0.1s
+frame 39: 36 solutions (check OK), total 1053, representatives 290, check failures 0
+frame 40: blk3 ok 0.0s
+frame 40: 4 solutions (check OK), total 1057, representatives 292, check failures 0
+frame 41: blk3 ok 0.0s
+frame 41: 6 solutions (check OK), total 1063, representatives 295, check failures 0
+frame 42: blk3 ok 0.0s
+frame 42: 6 solutions (check OK), total 1069, representatives 298, check failures 0
+frame 43: blk3 ok 0.1s
+frame 43: 34 solutions (check OK), total 1103, representatives 307, check failures 0
+frame 44: blk3 ok 0.1s
+frame 44: 40 solutions (check OK), total 1143, representatives 319, check failures 0
+frame 45: blk3 ok 0.1s
+frame 45: 10 solutions (check OK), total 1153, representatives 324, check failures 0
+frame 46: blk3 ok 0.1s
+frame 46: 60 solutions (check OK), total 1213, representatives 332, check failures 0
+frame 47: blk3 ok 0.1s
+frame 47: 18 solutions (check OK), total 1231, representatives 335, check failures 0
+frame 48: blk3 ok 0.1s
+frame 48: 30 solutions (check OK), total 1261, representatives 340, check failures 0
+frame 49: blk3 ok 0.0s
+frame 49: 6 solutions (check OK), total 1267, representatives 341, check failures 0
+frame 50: blk3 ok 0.0s
+frame 50: 6 solutions (check OK), total 1273, representatives 344, check failures 0
+frame 51: blk3 ok 0.1s
+frame 51: 0 solutions (check OK), total 1273, representatives 344, check failures 0
+frame 52: blk3 ok 0.1s
+frame 52: 60 solutions (check OK), total 1333, representatives 350, check failures 0
+frame 53: blk3 ok 0.0s
+frame 53: 6 solutions (check OK), total 1339, representatives 351, check failures 0
+frame 54: blk3 ok 0.1s
+frame 54: 0 solutions (check OK), total 1339, representatives 351, check failures 0
+frame 55: blk3 ok 0.1s
+frame 55: 0 solutions (check OK), total 1339, representatives 351, check failures 0
+frame 56: blk3 ok 0.1s
+frame 56: 0 solutions (check OK), total 1339, representatives 351, check failures 0
+frame 57: blk3 ok 0.1s
+frame 57: 0 solutions (check OK), total 1339, representatives 351, check failures 0
+frame 58: blk3 ok 0.2s
+frame 58: 101 solutions (check OK), total 1440, representatives 366, check failures 0
+frame 59: blk3 ok 0.1s
+frame 59: 123 solutions (check OK), total 1563, representatives 375, check failures 0
+frame 60: blk3 ok 0.1s
+frame 60: 12 solutions (check OK), total 1575, representatives 381, check failures 0
+frame 61: blk3 ok 0.1s
+frame 61: 0 solutions (check OK), total 1575, representatives 381, check failures 0
+frame 62: blk3 ok 0.1s
+frame 62: 88 solutions (check OK), total 1663, representatives 393, check failures 0
+frame 63: blk3 ok 0.0s
+frame 63: 4 solutions (check OK), total 1667, representatives 395, check failures 0
+frame 64: blk3 ok 0.2s
+frame 64: 510 solutions (check OK), total 2177, representatives 430, check failures 0
+frame 65: blk3 ok 0.1s
+frame 65: 96 solutions (check OK), total 2273, representatives 436, check failures 0
+frame 66: blk3 ok 0.1s
+frame 66: 123 solutions (check OK), total 2396, representatives 445, check failures 0
+frame 67: blk3 ok 0.1s
+frame 67: 88 solutions (check OK), total 2484, representatives 457, check failures 0
+frame 68: blk3 ok 0.0s
+frame 68: 52 solutions (check OK), total 2536, representatives 473, check failures 0
+frame 69: blk3 ok 0.1s
+frame 69: 36 solutions (check OK), total 2572, representatives 487, check failures 0
+frame 70: blk3 ok 0.0s
+frame 70: 36 solutions (check OK), total 2608, representatives 503, check failures 0
+frame 71: blk3 ok 0.0s
+frame 71: 4 solutions (check OK), total 2612, representatives 505, check failures 0
+frame 72: blk3 ok 0.0s
+frame 72: 18 solutions (check OK), total 2630, representatives 510, check failures 0
+frame 73: blk3 ok 0.1s
+frame 73: 54 solutions (check OK), total 2684, representatives 515, check failures 0
+frame 74: blk3 ok 0.1s
+frame 74: 36 solutions (check OK), total 2720, representatives 519, check failures 0
+frame 75: blk3 ok 0.0s
+frame 75: 8 solutions (check OK), total 2728, representatives 521, check failures 0
+frame 76: blk3 ok 0.1s
+frame 76: 4 solutions (check OK), total 2732, representatives 523, check failures 0
+frame 77: blk3 ok 0.0s
+frame 77: 0 solutions (check OK), total 2732, representatives 523, check failures 0
+frame 78: blk3 ok 0.0s
+frame 78: 0 solutions (check OK), total 2732, representatives 523, check failures 0
+frame 79: blk3 ok 0.0s
+frame 79: 12 solutions (check OK), total 2744, representatives 525, check failures 0
+frame 80: blk3 ok 0.1s
+frame 80: 40 solutions (check OK), total 2784, representatives 533, check failures 0
+frame 81: blk3 ok 0.1s
+frame 81: 5 solutions (check OK), total 2789, representatives 536, check failures 0
+frame 82: blk3 ok 0.1s
+frame 82: 26 solutions (check OK), total 2815, representatives 541, check failures 0
+frame 83: blk3 ok 0.1s
+frame 83: 42 solutions (check OK), total 2857, representatives 548, check failures 0
+frame 84: blk3 ok 0.1s
+frame 84: 56 solutions (check OK), total 2913, representatives 568, check failures 0
+frame 85: blk3 ok 0.1s
+frame 85: 4 solutions (check OK), total 2917, representatives 570, check failures 0
+frame 86: blk3 ok 0.1s
+frame 86: 44 solutions (check OK), total 2961, representatives 590, check failures 0
+frame 87: blk3 ok 0.1s
+frame 87: 8 solutions (check OK), total 2969, representatives 594, check failures 0
+frame 88: blk3 ok 0.1s
+frame 88: 0 solutions (check OK), total 2969, representatives 594, check failures 0
+frame 89: blk3 ok 0.0s
+frame 89: 8 solutions (check OK), total 2977, representatives 596, check failures 0
+frame 90: blk3 ok 0.0s
+frame 90: 2 solutions (check OK), total 2979, representatives 597, check failures 0
+frame 91: blk3 ok 0.0s
+frame 91: 8 solutions (check OK), total 2987, representatives 601, check failures 0
+frame 92: blk3 ok 0.1s
+frame 92: 4 solutions (check OK), total 2991, representatives 603, check failures 0
+frame 93: blk3 ok 0.0s
+frame 93: 6 solutions (check OK), total 2997, representatives 604, check failures 0
+frame 94: blk3 ok 0.0s
+frame 94: 0 solutions (check OK), total 2997, representatives 604, check failures 0
+frame 95: blk3 ok 0.2s
+frame 95: 101 solutions (check OK), total 3098, representatives 619, check failures 0
+frame 96: blk3 ok 0.1s
+frame 96: 32 solutions (check OK), total 3130, representatives 629, check failures 0
+frame 97: blk3 ok 0.1s
+frame 97: 30 solutions (check OK), total 3160, representatives 638, check failures 0
+frame 98: blk3 ok 0.1s
+frame 98: 14 solutions (check OK), total 3174, representatives 645, check failures 0
+frame 99: blk3 ok 0.1s
+frame 99: 0 solutions (check OK), total 3174, representatives 645, check failures 0
+frame 100: blk3 ok 0.2s
+frame 100: 140 solutions (check OK), total 3314, representatives 666, check failures 0
+frame 101: blk3 ok 0.1s
+frame 101: 106 solutions (check OK), total 3420, representatives 685, check failures 0
+frame 102: blk3 ok 0.1s
+frame 102: 4 solutions (check OK), total 3424, representatives 687, check failures 0
+frame 103: blk3 ok 0.2s
+frame 103: 67 solutions (check OK), total 3491, representatives 699, check failures 0
+frame 104: blk3 ok 0.1s
+frame 104: 28 solutions (check OK), total 3519, representatives 711, check failures 0
+frame 105: blk3 ok 0.1s
+frame 105: 12 solutions (check OK), total 3531, representatives 717, check failures 0
+frame 106: blk3 ok 0.2s
+frame 106: 0 solutions (check OK), total 3531, representatives 717, check failures 0
+frame 107: blk3 ok 0.1s
+frame 107: 12 solutions (check OK), total 3543, representatives 723, check failures 0
+frame 108: blk3 ok 0.1s
+frame 108: 123 solutions (check OK), total 3666, representatives 732, check failures 0
+frame 109: blk3 ok 0.0s
+frame 109: 2 solutions (check OK), total 3668, representatives 733, check failures 0
+frame 110: blk3 ok 0.1s
+frame 110: 88 solutions (check OK), total 3756, representatives 745, check failures 0
+frame 111: blk3 ok 0.1s
+frame 111: 36 solutions (check OK), total 3792, representatives 761, check failures 0
+frame 112: blk3 ok 0.1s
+frame 112: 36 solutions (check OK), total 3828, representatives 775, check failures 0
+frame 113: blk3 ok 0.1s
+frame 113: 24 solutions (check OK), total 3852, representatives 781, check failures 0
+frame 114: blk3 ok 0.1s
+frame 114: 80 solutions (check OK), total 3932, representatives 793, check failures 0
+frame 115: blk3 ok 0.1s
+frame 115: 510 solutions (check OK), total 4442, representatives 828, check failures 0
+frame 116: blk3 ok 0.1s
+frame 116: 123 solutions (check OK), total 4565, representatives 837, check failures 0
+frame 117: blk3 ok 0.0s
+frame 117: 14 solutions (check OK), total 4579, representatives 844, check failures 0
+frame 118: blk3 ok 0.1s
+frame 118: 91 solutions (check OK), total 4670, representatives 859, check failures 0
+frame 119: blk3 ok 0.0s
+frame 119: 4 solutions (check OK), total 4674, representatives 861, check failures 0
+frame 120: blk3 ok 0.1s
+frame 120: 16 solutions (check OK), total 4690, representatives 869, check failures 0
+frame 121: blk3 ok 0.1s
+frame 121: 12 solutions (check OK), total 4702, representatives 875, check failures 0
+frame 122: blk3 ok 0.1s
+frame 122: 12 solutions (check OK), total 4714, representatives 881, check failures 0
+frame 123: blk3 ok 0.1s
+frame 123: 16 solutions (check OK), total 4730, representatives 885, check failures 0
+frame 124: blk3 ok 0.0s
+frame 124: 8 solutions (check OK), total 4738, representatives 887, check failures 0
+frame 125: blk3 ok 0.0s
+frame 125: 6 solutions (check OK), total 4744, representatives 890, check failures 0
+frame 126: blk3 ok 0.1s
+frame 126: 24 solutions (check OK), total 4768, representatives 900, check failures 0
+frame 127: blk3 ok 0.1s
+frame 127: 8 solutions (check OK), total 4776, representatives 904, check failures 0
+frame 128: blk3 ok 0.0s
+frame 128: 16 solutions (check OK), total 4792, representatives 910, check failures 0
+frame 129: blk3 ok 0.1s
+frame 129: 32 solutions (check OK), total 4824, representatives 922, check failures 0
+frame 130: blk3 ok 0.1s
+frame 130: 20 solutions (check OK), total 4844, representatives 930, check failures 0
+frame 131: blk3 ok 0.0s
+frame 131: 6 solutions (check OK), total 4850, representatives 933, check failures 0
+frame 132: blk3 ok 0.0s
+frame 132: 2 solutions (check OK), total 4852, representatives 934, check failures 0
+frame 133: blk3 ok 0.0s
+frame 133: 6 solutions (check OK), total 4858, representatives 935, check failures 0
+frame 134: blk3 ok 0.0s
+frame 134: 0 solutions (check OK), total 4858, representatives 935, check failures 0
+frame 135: blk3 ok 0.0s
+frame 135: 72 solutions (check OK), total 4930, representatives 941, check failures 0
+frame 136: blk3 ok 0.1s
+frame 136: 12 solutions (check OK), total 4942, representatives 945, check failures 0
+frame 137: blk3 ok 0.0s
+frame 137: 2 solutions (check OK), total 4944, representatives 946, check failures 0
+frame 138: blk3 ok 0.1s
+frame 138: 132 solutions (check OK), total 5076, representatives 967, check failures 0
+frame 139: blk3 ok 0.1s
+frame 139: 67 solutions (check OK), total 5143, representatives 979, check failures 0
+frame 140: blk3 ok 0.0s
+frame 140: 18 solutions (check OK), total 5161, representatives 984, check failures 0
+frame 141: blk3 ok 0.0s
+frame 141: 8 solutions (check OK), total 5169, representatives 986, check failures 0
+frame 142: blk3 ok 0.1s
+frame 142: 42 solutions (check OK), total 5211, representatives 993, check failures 0
+frame 143: blk3 ok 0.0s
+frame 143: 40 solutions (check OK), total 5251, representatives 1009, check failures 0
+frame 144: blk3 ok 0.1s
+frame 144: 62 solutions (check OK), total 5313, representatives 1018, check failures 0
+frame 145: blk3 ok 0.2s
+frame 145: 114 solutions (check OK), total 5427, representatives 1037, check failures 0
+frame 146: blk3 ok 0.1s
+frame 146: 16 solutions (check OK), total 5443, representatives 1043, check failures 0
+frame 147: blk3 ok 0.1s
+frame 147: 4 solutions (check OK), total 5447, representatives 1045, check failures 0
+frame 148: blk3 ok 0.1s
+frame 148: 54 solutions (check OK), total 5501, representatives 1052, check failures 0
+frame 149: blk3 ok 0.0s
+frame 149: 10 solutions (check OK), total 5511, representatives 1057, check failures 0
+frame 150: blk3 ok 0.0s
+frame 150: 10 solutions (check OK), total 5521, representatives 1062, check failures 0
+frame 151: blk3 ok 0.1s
+frame 151: 18 solutions (check OK), total 5539, representatives 1067, check failures 0
+frame 152: blk3 ok 0.0s
+frame 152: 4 solutions (check OK), total 5543, representatives 1069, check failures 0
+frame 153: blk3 ok 0.0s
+frame 153: 10 solutions (check OK), total 5553, representatives 1072, check failures 0
+frame 154: blk3 ok 0.0s
+frame 154: 6 solutions (check OK), total 5559, representatives 1075, check failures 0
+frame 155: blk3 ok 0.1s
+frame 155: 132 solutions (check OK), total 5691, representatives 1096, check failures 0
+frame 156: blk3 ok 0.2s
+frame 156: 67 solutions (check OK), total 5758, representatives 1108, check failures 0
+frame 157: blk3 ok 0.1s
+frame 157: 8 solutions (check OK), total 5766, representatives 1112, check failures 0
+frame 158: blk3 ok 0.0s
+frame 158: 0 solutions (check OK), total 5766, representatives 1112, check failures 0
+frame 159: blk3 ok 0.0s
+frame 159: 4 solutions (check OK), total 5770, representatives 1114, check failures 0
+frame 160: blk3 ok 0.0s
+frame 160: 0 solutions (check OK), total 5770, representatives 1114, check failures 0
+frame 161: blk3 ok 0.0s
+frame 161: 4 solutions (check OK), total 5774, representatives 1116, check failures 0
+frame 162: blk3 ok 0.0s
+frame 162: 4 solutions (check OK), total 5778, representatives 1118, check failures 0
+frame 163: blk3 ok 0.0s
+frame 163: 2 solutions (check OK), total 5780, representatives 1119, check failures 0
+frame 164: blk3 ok 0.0s
+frame 164: 0 solutions (check OK), total 5780, representatives 1119, check failures 0
+frame 165: blk3 ok 0.0s
+frame 165: 0 solutions (check OK), total 5780, representatives 1119, check failures 0
+frame 166: blk3 ok 0.0s
+frame 166: 0 solutions (check OK), total 5780, representatives 1119, check failures 0
+frame 167: blk3 ok 0.0s
+frame 167: 0 solutions (check OK), total 5780, representatives 1119, check failures 0
+frame 168: blk3 ok 0.0s
+frame 168: 48 solutions (check OK), total 5828, representatives 1125, check failures 0
+frame 169: blk3 ok 0.0s
+frame 169: 0 solutions (check OK), total 5828, representatives 1125, check failures 0
+frame 170: blk3 ok 0.0s
+frame 170: 18 solutions (check OK), total 5846, representatives 1126, check failures 0
+frame 171: blk3 ok 0.0s
+frame 171: 0 solutions (check OK), total 5846, representatives 1126, check failures 0
+frame 172: blk3 ok 0.1s
+frame 172: 14 solutions (check OK), total 5860, representatives 1133, check failures 0
+frame 173: blk3 ok 0.1s
+frame 173: 14 solutions (check OK), total 5874, representatives 1140, check failures 0
+frame 174: blk3 ok 0.0s
+frame 174: 6 solutions (check OK), total 5880, representatives 1143, check failures 0
+frame 175: blk3 ok 0.0s
+frame 175: 0 solutions (check OK), total 5880, representatives 1143, check failures 0
+frame 176: blk3 ok 0.1s
+frame 176: 91 solutions (check OK), total 5971, representatives 1158, check failures 0
+frame 177: blk3 ok 0.1s
+frame 177: 54 solutions (check OK), total 6025, representatives 1161, check failures 0
+frame 178: blk3 ok 0.1s
+frame 178: 26 solutions (check OK), total 6051, representatives 1174, check failures 0
+frame 179: blk3 ok 0.0s
+frame 179: 26 solutions (check OK), total 6077, representatives 1187, check failures 0
+frame 180: blk3 ok 0.0s
+frame 180: 0 solutions (check OK), total 6077, representatives 1187, check failures 0
+frame 181: blk3 ok 0.1s
+frame 181: 138 solutions (check OK), total 6215, representatives 1220, check failures 0
+frame 182: blk3 ok 0.1s
+frame 182: 138 solutions (check OK), total 6353, representatives 1253, check failures 0
+frame 183: blk3 ok 0.1s
+frame 183: 138 solutions (check OK), total 6491, representatives 1272, check failures 0
+frame 184: blk3 ok 0.1s
+frame 184: 138 solutions (check OK), total 6629, representatives 1291, check failures 0
+frame 185: blk3 ok 0.1s
+frame 185: 138 solutions (check OK), total 6767, representatives 1324, check failures 0
+frame 186: blk3 ok 0.1s
+frame 186: 138 solutions (check OK), total 6905, representatives 1343, check failures 0
+frame 187: blk3 ok 0.1s
+frame 187: 118 solutions (check OK), total 7023, representatives 1359, check failures 0
+frame 188: blk3 ok 0.1s
+frame 188: 138 solutions (check OK), total 7161, representatives 1378, check failures 0
+frame 189: blk3 ok 0.1s
+frame 189: 118 solutions (check OK), total 7279, representatives 1397, check failures 0
+frame 190: blk3 ok 0.1s
+frame 190: 138 solutions (check OK), total 7417, representatives 1416, check failures 0
+N=25 f=7: 7417 solutions, 1416 up to isomorphism (714 also identifying transposes), check failures 0, incomplete frames 0 / 191

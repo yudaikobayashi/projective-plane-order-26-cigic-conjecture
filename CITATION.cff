@@ -6,8 +6,8 @@ authors:
   - family-names: "Kobayashi"
     given-names: "Yudai"
     alias: "yudaikobayashi"
-abstract: "Cigic (1986) showed that the full collineation group G of a projective plane of order 26 is a {3,5,13,23}-group and conjectured that it is a {3,5,13}-group. Using two companion results (no collineation of order 23 fixing a subplane of order 3; no elation of order p in a plane of order 2p) we prove the conjecture and show that a plane of order 26 has no elation of order 13. By group-theoretic arguments on the remaining types of elements of prime order, |G| is one of 1, 3, 5, 9, 13, 15, 25, 27, 39, 75, 81. Derivations were mostly made by AI (Claude, Anthropic) under the author's direction. Not peer reviewed."
-date-released: 2026-12-14
+abstract: "Cigic (1986) showed that the full collineation group G of a projective plane of order 26 is a {3,5,13,23}-group and conjectured that it is a {3,5,13}-group. Using two companion results (no collineation of order 23 fixing a subplane of order 3; no elation of order p in a plane of order 2p) we prove the conjecture and show that a plane of order 26 has no elation of order 13. By group-theoretic arguments on the remaining types of elements of prime order, |G| is one of 1, 3, 5, 9, 13, 15, 25, 27, 39, 75, 81. With computer assistance (exhaustive searches, with the reductions formalized in Lean 4) order 81 is excluded, and a group of order 75 has no element of order 3 that permutes the three fixed points of its subgroup of order 25 and fixes a subplane of order 2; so |G| is one of 1, 3, 5, 9, 13, 15, 25, 27, 39, 75. Derivations were mostly made by AI (Claude, Anthropic) under the author's direction. Not peer reviewed."
+date-released: 2026-12-26
 url: "https://github.com/yudaikobayashi/projective-plane-order-26-cigic-conjecture"
 repository-code: "https://github.com/yudaikobayashi/projective-plane-order-26-cigic-conjecture"
 license:

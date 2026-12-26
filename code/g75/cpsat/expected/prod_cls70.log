@@ -1,0 +1,2 @@
+priority 0x40
+RESULT cls70 INFEASIBLE blocks 30/480 blocknodes 120041 wing_models 30 row_ok 0 col_ok 0 unknown 0 cpsat 139.4s total 187.0s rem=33   (ROT=1, wing TL 300, first hyb version; same logic)

@@ -1,0 +1,23 @@
+priority 0x40
+0 1s
+100 17s
+200 34s
+300 51s
+400 68s
+500 92s
+600 112s
+700 128s
+800 145s
+900 162s
+1000 182s
+1100 198s
+1200 214s
+1300 234s
+1400 250s
+aut/ord3/rho7 hist Counter({(3, 2, 2): 1208, (9, 2, 2): 73, (9, 8, 2): 54, (6, 2, 2): 53, (18, 8, 2): 28})
+distinct row-subproblems 134
+A with >1 distinct row subproblem 0
+consistency: colsubs(A) == rowsubs(A^T): True
+T involution: True self-transpose 12
+transpose classes 714
+done 253s

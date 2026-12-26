@@ -1,0 +1,5 @@
+=== N=25 f=7 r=6 A7(Fano mod 3) [priority class = 0x40] 2026-12-17 10:07
+fixed-row candidates 83930, orbit-row candidates 695004
+labelled frames (doubly lexical) 1372, nodes 334416, 106.9s
+frame classes (all row/col permutations within classes): 191  111.2s
+wrote frame3_25_7.json (191)  111.2s
