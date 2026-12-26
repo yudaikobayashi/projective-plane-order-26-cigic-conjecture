@@ -65,7 +65,7 @@ The `A3_25_7.json` written by `blkrun.py` is byte-identical to `g75/A3_25_7.json
 | 36 problems covering the other 38 joint classes | `python -I run_plan2.py 0 2` and `python -I run_plan2.py 1 2` | `pres_w*.log`: 36 × `TASKDONE … contradiction` (`python -I status.py`) | 1.5 CPU hours |
 | Positive controls | see below | `expected/ctlj_pg8.log`, `ctlj_final.log`, `ctlj_pieces.log` | 1 h in all |
 
-The runs in `expected/pres_w*.log` used an earlier build of `zj` in which the splitting of a joint problem into pieces depended on the search order. The only run affected (A410) was repeated with the current `zj.c` (`expected/a410b_w*.log`, same total node count 776747747). Unsplit runs give identical node counts with both builds.
+`expected/verify45b.log` and `expected/pres_w*.log` are from a complete run of these two steps on 2026-12-26 with the `zj.c` and the scripts of this folder (81 problems, all `contradiction`; `status.py`: joint classes killed 38 / 38, transpose classes killed 220 / 220, 1.178e+09 nodes). The times in these logs are elapsed times on a computer shared with other jobs (5.4 h in all for the second step).
 
 Positive controls (`ctlj.py` prints one line per run and a summary line; append the output of each group to one log):
 

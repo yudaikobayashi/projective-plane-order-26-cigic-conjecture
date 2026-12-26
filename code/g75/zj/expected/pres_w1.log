@@ -1,52 +1,67 @@
-PIECE joint:A190_r0:1:2:0 0 1 contradiction nodes 67268 time 0.37 priority 0x40 12-16 01:00
+PIECE joint:A190_r0:1:2:0 0 1 contradiction nodes 67268 time 0.29 priority 0x40 12-26 14:17
 TASKDONE joint:A190_r0:1:2:0 contradiction pieces 1
-PIECE single:sub34:0:0:6 0 1 contradiction nodes 388447 time 1.82 priority 0x40 12-16 01:00
+PIECE single:sub34:0:0:6 0 1 contradiction nodes 388447 time 1.36 priority 0x40 12-26 14:17
 TASKDONE single:sub34:0:0:6 contradiction pieces 1
-PIECE single:sub34:0:0:4 0 1 contradiction nodes 451462 time 2.22 priority 0x40 12-16 01:00
+PIECE single:sub34:0:0:4 0 1 contradiction nodes 451462 time 1.61 priority 0x40 12-26 14:17
 TASKDONE single:sub34:0:0:4 contradiction pieces 1
-PIECE single:sub95:0:0:4 0 1 contradiction nodes 704789 time 3.57 priority 0x40 12-16 01:00
+PIECE single:sub95:0:0:4 0 1 contradiction nodes 704789 time 8.43 priority 0x40 12-26 14:17
 TASKDONE single:sub95:0:0:4 contradiction pieces 1
-PIECE joint:A131_r0:1:3:0 0 1 contradiction nodes 869102 time 2.31 priority 0x40 12-16 01:00
+PIECE joint:A131_r0:1:3:0 0 1 contradiction nodes 869102 time 9.64 priority 0x40 12-26 14:17
 TASKDONE joint:A131_r0:1:3:0 contradiction pieces 1
-PIECE joint:A554_r0:1:10:0 0 1 contradiction nodes 834912 time 3.27 priority 0x40 12-16 01:00
+PIECE joint:A554_r0:1:10:0 0 1 contradiction nodes 834912 time 13.35 priority 0x40 12-26 14:18
 TASKDONE joint:A554_r0:1:10:0 contradiction pieces 1
-PIECE single:sub70:0:0:4 0 1 contradiction nodes 1614422 time 8.10 priority 0x40 12-16 01:00
+PIECE single:sub70:0:0:4 0 1 contradiction nodes 1614422 time 34.04 priority 0x40 12-26 14:18
 TASKDONE single:sub70:0:0:4 contradiction pieces 1
-PIECE single:sub123:0:0:4 0 1 contradiction nodes 1614432 time 7.45 priority 0x40 12-16 01:00
+PIECE single:sub123:0:0:4 0 1 contradiction nodes 1614432 time 32.38 priority 0x40 12-26 14:19
 TASKDONE single:sub123:0:0:4 contradiction pieces 1
-PIECE joint:A108_r0:0:6:1 0 1 contradiction nodes 1777792 time 7.44 priority 0x40 12-16 01:00
+PIECE joint:A108_r0:0:6:1 0 1 contradiction nodes 1777792 time 32.36 priority 0x40 12-26 14:19
 TASKDONE joint:A108_r0:0:6:1 contradiction pieces 1
-PIECE joint:A143_r0:1:1:0 0 1 contradiction nodes 2846646 time 13.14 priority 0x40 12-16 01:01
+PIECE joint:A143_r0:1:1:0 0 1 contradiction nodes 2846646 time 55.50 priority 0x40 12-26 14:20
 TASKDONE joint:A143_r0:1:1:0 contradiction pieces 1
-PIECE single:sub86:0:4:2 0 1 contradiction nodes 3072048 time 9.64 priority 0x40 12-16 01:01
+PIECE single:sub86:0:4:2 0 1 contradiction nodes 3072048 time 43.09 priority 0x40 12-26 14:21
 TASKDONE single:sub86:0:4:2 contradiction pieces 1
-PIECE joint:A261_r0:0:0:7 0 1 contradiction nodes 3182825 time 11.49 priority 0x40 12-16 01:01
+PIECE joint:A261_r0:0:0:7 0 1 contradiction nodes 3182825 time 50.69 priority 0x40 12-26 14:22
 TASKDONE joint:A261_r0:0:0:7 contradiction pieces 1
-PIECE single:sub77:0:0:5 0 1 contradiction nodes 4045426 time 16.13 priority 0x40 12-16 01:01
+PIECE single:sub77:0:0:5 0 1 contradiction nodes 4045426 time 70.33 priority 0x40 12-26 14:23
 TASKDONE single:sub77:0:0:5 contradiction pieces 1
-PIECE joint:A542_r0:0:5:0 0 1 contradiction nodes 5126416 time 18.05 priority 0x40 12-16 01:02
+PIECE joint:A542_r0:0:5:0 0 1 contradiction nodes 5126416 time 78.07 priority 0x40 12-26 14:24
 TASKDONE joint:A542_r0:0:5:0 contradiction pieces 1
-PIECE joint:A374_r0:0:0:0 0 1 contradiction nodes 9984058 time 35.30 priority 0x40 12-16 01:02
+PIECE joint:A374_r0:0:0:0 0 1 contradiction nodes 9984058 time 153.98 priority 0x40 12-26 14:27
 TASKDONE joint:A374_r0:0:0:0 contradiction pieces 1
-PIECE joint:A368_r0:0:6:2 0 1 contradiction nodes 13754273 time 46.41 priority 0x40 12-16 01:03
+PIECE joint:A368_r0:0:6:2 0 1 contradiction nodes 13754273 time 200.07 priority 0x40 12-26 14:30
 TASKDONE joint:A368_r0:0:6:2 contradiction pieces 1
-PIECE joint:A171_r0:1:4:0 0 1 contradiction nodes 21004524 time 127.83 priority 0x40 12-16 01:05
+PIECE joint:A171_r0:1:4:0 0 1 contradiction nodes 21004524 time 549.79 priority 0x40 12-26 14:39
 TASKDONE joint:A171_r0:1:4:0 contradiction pieces 1
-PIECE single:sub78:0:0:6 0 1 contradiction nodes 34813730 time 124.49 priority 0x40 12-16 01:07
+PIECE single:sub78:0:0:6 0 1 contradiction nodes 34813730 time 523.79 priority 0x40 12-26 14:48
 TASKDONE single:sub78:0:0:6 contradiction pieces 1
-PIECE single:sub97:0:11:0 0 7 contradiction nodes 22332261 time 194.46 priority 0x40 12-16 01:10
-PIECE single:sub97:0:11:0 1 7 contradiction nodes 21643615 time 191.67 priority 0x40 12-16 01:14
-PIECE single:sub97:0:11:0 2 7 contradiction nodes 23653811 time 213.36 priority 0x40 12-16 01:17
-PIECE single:sub97:0:11:0 3 7 contradiction nodes 22847575 time 197.41 priority 0x40 12-16 01:20
-PIECE single:sub97:0:11:0 4 7 contradiction nodes 21190545 time 200.35 priority 0x40 12-16 01:24
-PIECE single:sub97:0:11:0 5 7 contradiction nodes 22238558 time 203.65 priority 0x40 12-16 01:27
-PIECE single:sub97:0:11:0 6 7 contradiction nodes 21762747 time 187.09 priority 0x40 12-16 01:30
+PIECE single:sub97:0:11:0 0 7 contradiction nodes 20208027 time 739.55 priority 0x40 12-26 15:00
+PIECE single:sub97:0:11:0 1 7 contradiction nodes 21242744 time 749.55 priority 0x40 12-26 15:13
+PIECE single:sub97:0:11:0 2 7 contradiction nodes 22998684 time 788.63 priority 0x40 12-26 15:26
+PIECE single:sub97:0:11:0 3 7 contradiction nodes 26453034 time 884.69 priority 0x40 12-26 15:41
+PIECE single:sub97:0:11:0 4 7 contradiction nodes 21110391 time 701.03 priority 0x40 12-26 15:53
+PIECE single:sub97:0:11:0 5 7 contradiction nodes 22088739 time 702.19 priority 0x40 12-26 16:04
+PIECE single:sub97:0:11:0 6 7 contradiction nodes 21567493 time 686.80 priority 0x40 12-26 16:16
 TASKDONE single:sub97:0:11:0 contradiction pieces 7
-PIECE joint:A410_r0:1:6:1 0 22 contradiction nodes 38016096 time 139.61 priority 0x40 12-16 01:33
-PIECE joint:A410_r0:1:6:1 1 22 contradiction nodes 38420425 time 146.26 priority 0x40 12-16 01:35
-PIECE joint:A410_r0:1:6:1 2 22 contradiction nodes 38136533 time 141.42 priority 0x40 12-16 01:37
-PIECE joint:A410_r0:1:6:1 3 22 contradiction nodes 38347056 time 143.05 priority 0x40 12-16 01:40
-PIECE joint:A410_r0:1:6:1 4 22 contradiction nodes 31608230 time 118.70 priority 0x40 12-16 01:42
-PIECE joint:A410_r0:1:6:1 5 22 contradiction nodes 38439131 time 148.19 priority 0x40 12-16 01:44
-PIECE joint:A410_r0:1:6:1 6 22 contradiction nodes 34507346 time 117.14 priority 0x40 12-16 01:46
+PIECE joint:A410_r0:1:6:1 0 22 contradiction nodes 11770707 time 157.79 priority 0x40 12-26 16:18
+PIECE joint:A410_r0:1:6:1 1 22 contradiction nodes 35572832 time 476.98 priority 0x40 12-26 16:26
+PIECE joint:A410_r0:1:6:1 2 22 contradiction nodes 30087471 time 405.53 priority 0x40 12-26 16:33
+PIECE joint:A410_r0:1:6:1 3 22 contradiction nodes 35527689 time 475.99 priority 0x40 12-26 16:41
+PIECE joint:A410_r0:1:6:1 4 22 contradiction nodes 21650655 time 300.72 priority 0x40 12-26 16:46
+PIECE joint:A410_r0:1:6:1 5 22 contradiction nodes 49945386 time 666.01 priority 0x40 12-26 16:57
+PIECE joint:A410_r0:1:6:1 6 22 contradiction nodes 23591982 time 320.97 priority 0x40 12-26 17:02
+PIECE joint:A410_r0:1:6:1 7 22 contradiction nodes 33584225 time 446.71 priority 0x40 12-26 17:10
+PIECE joint:A410_r0:1:6:1 8 22 contradiction nodes 32792715 time 430.00 priority 0x40 12-26 17:17
+PIECE joint:A410_r0:1:6:1 9 22 contradiction nodes 29868813 time 391.71 priority 0x40 12-26 17:24
+PIECE joint:A410_r0:1:6:1 10 22 contradiction nodes 27343734 time 368.20 priority 0x40 12-26 17:30
+PIECE joint:A410_r0:1:6:1 11 22 contradiction nodes 47816139 time 622.61 priority 0x40 12-26 17:40
+PIECE joint:A410_r0:1:6:1 12 22 contradiction nodes 44493717 time 590.12 priority 0x40 12-26 17:50
+PIECE joint:A410_r0:1:6:1 13 22 contradiction nodes 37798221 time 505.58 priority 0x40 12-26 17:58
+PIECE joint:A410_r0:1:6:1 14 22 contradiction nodes 39036744 time 509.34 priority 0x40 12-26 18:07
+PIECE joint:A410_r0:1:6:1 15 22 contradiction nodes 41121880 time 531.83 priority 0x40 12-26 18:16
+PIECE joint:A410_r0:1:6:1 16 22 contradiction nodes 41195742 time 540.08 priority 0x40 12-26 18:25
+PIECE joint:A410_r0:1:6:1 17 22 contradiction nodes 29484974 time 394.50 priority 0x40 12-26 18:31
+PIECE joint:A410_r0:1:6:1 18 22 contradiction nodes 34823589 time 460.20 priority 0x40 12-26 18:39
+PIECE joint:A410_r0:1:6:1 19 22 contradiction nodes 30050059 time 391.06 priority 0x40 12-26 18:46
+PIECE joint:A410_r0:1:6:1 20 22 contradiction nodes 48969385 time 632.31 priority 0x40 12-26 18:56
+PIECE joint:A410_r0:1:6:1 21 22 contradiction nodes 50221088 time 656.54 priority 0x40 12-26 19:07
 TASKDONE joint:A410_r0:1:6:1 contradiction pieces 22
